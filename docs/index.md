@@ -1,7 +1,5 @@
 # Uma Musume Reference
 
-<!-- Theme: sphinx_rtd_theme -->
-
 ```{toctree}
 :maxdepth: 2
 

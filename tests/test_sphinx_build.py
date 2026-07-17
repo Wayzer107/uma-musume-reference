@@ -34,7 +34,9 @@ def test_html_build_writes_the_expected_home_page(tmp_path: Path) -> None:
 
     page = (tmp_path / "index.html").read_text(encoding="utf-8")
     assert "Uma Musume Reference" in page
-    assert "sphinx_rtd_theme" in page
+    assert 'href="_static/css/theme.css' in page
+    assert 'class="wy-grid-for-nav"' in page
+    assert "<!-- Theme: sphinx_rtd_theme -->" not in page
 
 
 def test_navigation_and_source_map_skeleton_are_auditable() -> None:

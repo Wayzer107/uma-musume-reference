@@ -1,4 +1,6 @@
 Uma Musume Reference.pdf
+# Temporary PDF extraction workspace
+work/pdf-extraction/
 docs/_build/
 .pytest_cache/
 __pycache__/
