@@ -1,0 +1,5 @@
+Uma Musume Reference.pdf
+docs/_build/
+.pytest_cache/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,14 @@
+img {
+  height: auto;
+  max-width: 100%;
+}
+
+table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+a {
+  overflow-wrap: anywhere;
+}
