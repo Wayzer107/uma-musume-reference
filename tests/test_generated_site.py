@@ -95,11 +95,25 @@ def test_task_six_review_corrections_preserve_link_lists_chart_and_emote_asset()
 
 def test_attribution_and_cc_by_nc_license_are_complete() -> None:
     license_text = (ROOT / "LICENSE").read_text(encoding="utf-8")
+    normalized_license = re.sub(r"\s+", " ", license_text)
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     credits = (ROOT / "docs" / "credits-license.md").read_text(encoding="utf-8")
 
     assert "Creative Commons Attribution-NonCommercial 4.0 International Public License" in license_text
-    assert "Section 1 — Definitions" in license_text
+    assert "Section 1 -- Definitions" in license_text
+    for required in (
+        "Adapter's License",
+        "Section 2 -- Scope",
+        "Every recipient of the Licensed Material automatically receives an offer",
+        "Section 3 -- License Conditions",
+        "Section 4 -- Sui Generis Database Rights",
+        "Section 5 -- Disclaimer of Warranties and Limitation of Liability",
+        "Section 6 -- Term and Termination",
+        "Section 7 -- Other Terms and Conditions",
+        "Section 8 -- Interpretation",
+        "Creative Commons is not a party to its public licenses",
+    ):
+        assert required in normalized_license
     for text in (readme, credits):
         for required in ("Erzzy", "celery", "KuromiAK", "Ko-fi", "CC BY-NC 4.0"):
             assert required in text

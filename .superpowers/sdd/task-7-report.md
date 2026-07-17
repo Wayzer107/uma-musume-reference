@@ -25,3 +25,13 @@ The available browser runtime reported `No browser is available`, so interactive
 desktop/mobile screenshot inspection could not run in this environment. The
 rendered HTML and responsive footer CSS were validated statically; no visual
 defects were observed through the available checks.
+
+## Review-finding correction
+
+- Replaced the abbreviated LICENSE with the complete CC BY-NC 4.0 legal code,
+  including Sections 1--8 and the Creative Commons notice.
+- Extended the attribution/license regression test to cover the numbered legal
+  sections and representative mandatory terms.
+- Re-ran the focused license test, full pytest suite, strict audit, and HTML
+  build successfully (pytest continues to emit the existing cache-permission
+  warning after passing).
