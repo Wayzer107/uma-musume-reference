@@ -4,272 +4,272 @@
   destination: progression/index.md
   anchor: gacha-42-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Training Pass '
   source_page: 43
   source_occurrence: 1
   destination: progression/index.md
   anchor: training-pass-43-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Training Umas '
   source_page: 44
   source_occurrence: 1
   destination: progression/index.md
   anchor: training-umas-44-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Inheritance '
   source_page: 45
   source_occurrence: 1
   destination: progression/index.md
   anchor: inheritance-45-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Calculating compatibility '
   source_page: 48
   source_occurrence: 1
   destination: progression/index.md
   anchor: calculating-compatibility-48-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: '3 Star Blue Factor Chance '
   source_page: 50
   source_occurrence: 1
   destination: progression/index.md
   anchor: 3-star-blue-factor-chance-50-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Raising Aptitude '
   source_page: 50
   source_occurrence: 1
   destination: progression/index.md
   anchor: raising-aptitude-50-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Chance of Inheriting Factors '
   source_page: 50
   source_occurrence: 1
   destination: progression/index.md
   anchor: chance-of-inheriting-factors-50-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Chance of Getting White Factors '
   source_page: 51
   source_occurrence: 1
   destination: progression/index.md
   anchor: chance-of-getting-white-factors-51-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: ' '
   source_page: 51
   source_occurrence: 1
   destination: progression/index.md
   anchor: source-heading-51-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Finding Friends '
   source_page: 52
   source_occurrence: 1
   destination: progression/index.md
   anchor: finding-friends-52-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Uma Musume DB '
   source_page: 52
   source_occurrence: 1
   destination: progression/index.md
   anchor: uma-musume-db-52-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'GameWith '
   source_page: 52
   source_occurrence: 1
   destination: progression/index.md
   anchor: gamewith-52-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'DjeetaSearch '
   source_page: 53
   source_occurrence: 1
   destination: progression/index.md
   anchor: djeetasearch-53-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Friends to Look For '
   source_page: 53
   source_occurrence: 1
   destination: progression/index.md
   anchor: friends-to-look-for-53-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Adding Friends '
   source_page: 55
   source_occurrence: 1
   destination: progression/index.md
   anchor: adding-friends-55-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Support Card Restrictions '
   source_page: 56
   source_occurrence: 1
   destination: progression/index.md
   anchor: support-card-restrictions-56-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Currencies '
   source_page: 57
   source_occurrence: 1
   destination: progression/index.md
   anchor: currencies-57-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Jewels (Carrots) '
   source_page: 57
   source_occurrence: 1
   destination: progression/index.md
   anchor: jewels-carrots-57-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Friend Points '
   source_page: 58
   source_occurrence: 1
   destination: progression/index.md
   anchor: friend-points-58-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Trainer Medals '
   source_page: 58
   source_occurrence: 1
   destination: progression/index.md
   anchor: trainer-medals-58-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Clovers '
   source_page: 59
   source_occurrence: 1
   destination: progression/index.md
   anchor: clovers-59-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Horseshoes '
   source_page: 59
   source_occurrence: 1
   destination: progression/index.md
   anchor: horseshoes-59-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Statues '
   source_page: 59
   source_occurrence: 1
   destination: progression/index.md
   anchor: statues-59-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Support Card Tickets '
   source_page: 60
   source_occurrence: 1
   destination: progression/index.md
   anchor: support-card-tickets-60-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Shoes, Banners, and Dream Glitter '
   source_page: 61
   source_occurrence: 1
   destination: progression/index.md
   anchor: shoes-banners-and-dream-glitter-61-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Hint Books '
   source_page: 62
   source_occurrence: 1
   destination: progression/index.md
   anchor: hint-books-62-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Limit Break Crystals '
   source_page: 63
   source_occurrence: 1
   destination: progression/index.md
   anchor: limit-break-crystals-63-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: ' '
   source_page: 63
   source_occurrence: 1
   destination: progression/index.md
   anchor: source-heading-63-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Support Card Tier Lists (Outdated) '
   source_page: 64
   source_occurrence: 1
   destination: progression/index.md
   anchor: support-card-tier-lists-outdated-64-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Customizing the Tier Lists '
   source_page: 64
   source_occurrence: 1
   destination: progression/index.md
   anchor: customizing-the-tier-lists-64-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: ' '
   source_page: 65
   source_occurrence: 1
   destination: progression/index.md
   anchor: source-heading-65-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Technical Information '
   source_page: 66
   source_occurrence: 1
   destination: progression/index.md
   anchor: technical-information-66-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Support Card Builds '
   source_page: 67
   source_occurrence: 1
   destination: support-cards/index.md
   anchor: support-card-builds-67-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Project L’Arc '
   source_page: 67
   source_occurrence: 1
@@ -316,144 +316,144 @@
   destination: support-cards/index.md
   anchor: debuff-builds-72-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Consistency vs Perfection '
   source_page: 73
   source_occurrence: 1
   destination: support-cards/index.md
   anchor: consistency-vs-perfection-73-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Group Cards '
   source_page: 74
   source_occurrence: 1
   destination: support-cards/index.md
   anchor: group-cards-74-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Telling Time '
   source_page: 75
   source_occurrence: 1
   destination: training/index.md
   anchor: telling-time-75-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Fan Goals '
   source_page: 76
   source_occurrence: 1
   destination: training/index.md
   anchor: fan-goals-76-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: ' '
   source_page: 76
   source_occurrence: 1
   destination: training/index.md
   anchor: source-heading-76-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Optional Races '
   source_page: 77
   source_occurrence: 1
   destination: training/index.md
   anchor: optional-races-77-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Training Events '
   source_page: 78
   source_occurrence: 1
   destination: training/index.md
   anchor: training-events-78-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Crane Game '
   source_page: 78
   source_occurrence: 1
   destination: training/index.md
   anchor: crane-game-78-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Acupuncturist Anshinzawa '
   source_page: 79
   source_occurrence: 1
   destination: training/index.md
   anchor: acupuncturist-anshinzawa-79-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'New Years '
   source_page: 80
   source_occurrence: 1
   destination: training/index.md
   anchor: new-years-80-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Lottery '
   source_page: 81
   source_occurrence: 1
   destination: training/index.md
   anchor: lottery-81-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Summer '
   source_page: 82
   source_occurrence: 1
   destination: training/index.md
   anchor: summer-82-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Fan Checkpoints (and Unique Skill Levels) '
   source_page: 83
   source_occurrence: 1
   destination: training/index.md
   anchor: fan-checkpoints-and-unique-skill-levels-83-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Conditions '
   source_page: 84
   source_occurrence: 1
   destination: training/index.md
   anchor: conditions-84-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Positive '
   source_page: 84
   source_occurrence: 1
   destination: training/index.md
   anchor: positive-84-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Negative '
   source_page: 84
   source_occurrence: 1
   destination: training/index.md
   anchor: negative-84-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Basic Training Strategy '
   source_page: 86
   source_occurrence: 1
   destination: training/index.md
   anchor: basic-training-strategy-86-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Advanced Training Strategy (URA) '
   source_page: 87
   source_occurrence: 1
@@ -613,8 +613,8 @@
   destination: training/index.md
   anchor: micro-optimizations-106-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Detailed Scenario Info '
   source_page: 108
   source_occurrence: 1
@@ -653,176 +653,176 @@
   destination: training/index.md
   anchor: stats-110-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: ' '
   source_page: 112
   source_occurrence: 1
   destination: training/index.md
   anchor: source-heading-112-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Stamina vs Guts '
   source_page: 113
   source_occurrence: 1
   destination: training/index.md
   anchor: stamina-vs-guts-113-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'HP '
   source_page: 113
   source_occurrence: 1
   destination: training/index.md
   anchor: hp-113-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Stamina Calculator '
   source_page: 114
   source_occurrence: 1
   destination: training/index.md
   anchor: stamina-calculator-114-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Required Stamina Chart '
   source_page: 115
   source_occurrence: 1
   destination: training/index.md
   anchor: required-stamina-chart-115-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Aptitudes '
   source_page: 116
   source_occurrence: 1
   destination: training/index.md
   anchor: aptitudes-116-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Percentages of Events '
   source_page: 117
   source_occurrence: 1
   destination: training/index.md
   anchor: percentages-of-events-117-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Resting/お休み '
   source_page: 117
   source_occurrence: 1
   destination: training/index.md
   anchor: resting-117-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Dating/お出かけ '
   source_page: 117
   source_occurrence: 1
   destination: training/index.md
   anchor: dating-117-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Sharp/切れ者 '
   source_page: 117
   source_occurrence: 1
   destination: training/index.md
   anchor: sharp-117-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Overweight/太り気味 '
   source_page: 117
   source_occurrence: 1
   destination: training/index.md
   anchor: overweight-117-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Lazy/なまけ癖 '
   source_page: 117
   source_occurrence: 1
   destination: training/index.md
   anchor: lazy-117-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Migraine/片頭痛 '
   source_page: 117
   source_occurrence: 1
   destination: training/index.md
   anchor: migraine-117-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Insomnia/夜ふかし気味 '
   source_page: 117
   source_occurrence: 1
   destination: training/index.md
   anchor: insomnia-117-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Extra Training/追加の自主トレ '
   source_page: 118
   source_occurrence: 1
   destination: training/index.md
   anchor: extra-training-118-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Failed trainings that consume energy '
   source_page: 118
   source_occurrence: 1
   destination: training/index.md
   anchor: failed-trainings-that-consume-energy-118-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Friend Cards '
   source_page: 118
   source_occurrence: 1
   destination: training/index.md
   anchor: friend-cards-118-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Uma Ranks and Score '
   source_page: 119
   source_occurrence: 1
   destination: training/index.md
   anchor: uma-ranks-and-score-119-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Score Calculation '
   source_page: 119
   source_occurrence: 1
   destination: training/index.md
   anchor: score-calculation-119-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Points for Ranks '
   source_page: 121
   source_occurrence: 1
   destination: training/index.md
   anchor: points-for-ranks-121-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Racing Series / Triple Crowns '
   source_page: 122
   source_occurrence: 1
   destination: training/index.md
   anchor: racing-series-triple-crowns-122-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Uma Musume Reviews '
   source_page: 123
   source_occurrence: 1
@@ -1261,192 +1261,192 @@
   destination: community/index.md
   anchor: circles-198-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Ranking Rewards '
   source_page: 198
   source_occurrence: 1
   destination: community/index.md
   anchor: ranking-rewards-198-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Emote Translations '
   source_page: 199
   source_occurrence: 1
   destination: community/index.md
   anchor: emote-translations-199-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'In-Game Events '
   source_page: 200
   source_occurrence: 1
   destination: community/index.md
   anchor: in-game-events-200-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Trainer Exchange '
   source_page: 200
   source_occurrence: 1
   destination: community/index.md
   anchor: trainer-exchange-200-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Legend Race '
   source_page: 201
   source_occurrence: 1
   destination: community/index.md
   anchor: legend-race-201-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Daily Legend Race '
   source_page: 202
   source_occurrence: 1
   destination: community/index.md
   anchor: daily-legend-race-202-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Story Events (Roulette) '
   source_page: 203
   source_occurrence: 1
   destination: community/index.md
   anchor: story-events-roulette-203-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Show Time '
   source_page: 205
   source_occurrence: 1
   destination: community/index.md
   anchor: show-time-205-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Trainer Skills Test '
   source_page: 206
   source_occurrence: 1
   destination: community/index.md
   anchor: trainer-skills-test-206-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Racing Carnival '
   source_page: 207
   source_occurrence: 1
   destination: community/index.md
   anchor: racing-carnival-207-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Scouting Event '
   source_page: 208
   source_occurrence: 1
   destination: community/index.md
   anchor: scouting-event-208-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Uma Musume Strolls '
   source_page: 209
   source_occurrence: 1
   destination: community/index.md
   anchor: uma-musume-strolls-209-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Tachyon’s Inheritance Research '
   source_page: 210
   source_occurrence: 1
   destination: community/index.md
   anchor: tachyons-inheritance-research-210-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Master’s Challenge '
   source_page: 211
   source_occurrence: 1
   destination: community/index.md
   anchor: masters-challenge-211-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Speedrunning Trainings '
   source_page: 213
   source_occurrence: 1
   destination: training/index.md
   anchor: speedrunning-trainings-213-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: ' '
   source_page: 213
   source_occurrence: 1
   destination: training/index.md
   anchor: source-heading-213-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Support Cards In Detail '
   source_page: 214
   source_occurrence: 1
   destination: support-cards/index.md
   anchor: support-cards-in-detail-214-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Stat Stick Passives '
   source_page: 214
   source_occurrence: 1
   destination: support-cards/index.md
   anchor: stat-stick-passives-214-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Other Passives '
   source_page: 215
   source_occurrence: 1
   destination: support-cards/index.md
   anchor: other-passives-215-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Friend Card Passives '
   source_page: 215
   source_occurrence: 1
   destination: support-cards/index.md
   anchor: friend-card-passives-215-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Agemasen Rates '
   source_page: 216
   source_occurrence: 1
   destination: support-cards/index.md
   anchor: agemasen-rates-216-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Race Bonus Benefits '
   source_page: 216
   source_occurrence: 1
   destination: support-cards/index.md
   anchor: race-bonus-benefits-216-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Calculating Training Stat Gain '
   source_page: 217
   source_occurrence: 1
   destination: support-cards/index.md
   anchor: calculating-training-stat-gain-217-1
   migration_kind: internal
-  migrated: false
-  reviewed: false
+  migrated: true
+  reviewed: true
 - source_heading: 'Skills '
   source_page: 218
   source_occurrence: 1

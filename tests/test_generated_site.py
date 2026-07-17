@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import re
 
 import yaml
 
@@ -39,3 +40,28 @@ def test_task_five_mappings_are_reviewed_only_after_migration() -> None:
         if entry["destination"] in task_five_destinations:
             assert entry["migrated"] is True
             assert entry["reviewed"] is True
+
+
+def test_task_six_mappings_are_complete_unique_and_reference_existing_local_images() -> None:
+    entries = yaml.safe_load((ROOT / "data" / "source-map.yml").read_text(encoding="utf-8"))
+    destinations = {
+        "progression/index.md",
+        "support-cards/index.md",
+        "training/index.md",
+        "community/index.md",
+    }
+    task_entries = [entry for entry in entries if entry["destination"] in destinations]
+
+    assert task_entries
+    assert len({(entry["source_heading"], entry["source_page"], entry.get("source_occurrence", 1)) for entry in task_entries}) == len(task_entries)
+    for entry in task_entries:
+        assert (ROOT / "docs" / entry["destination"]).is_file()
+        assert entry["migrated"] is True
+        assert entry["reviewed"] is True
+
+    for destination in destinations:
+        document = (ROOT / "docs" / destination).read_text(encoding="utf-8")
+        for target in re.findall(r"!\[[^]]*\]\(([^)]+)\)", document):
+            if "://" not in target and not target.startswith("#"):
+                asset = target.split("#", 1)[0]
+                assert (ROOT / "docs" / destination).parent.joinpath(asset).resolve().is_file()
