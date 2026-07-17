@@ -29,3 +29,33 @@ implemented.
 No repository was created or pushed, no Pages setting was enabled, and no
 deployment was observed. Explicit user approval is required before those
 actions.
+
+## Recovery review fixes
+
+Changed files:
+
+- `.github/workflows/pages.yml`
+- `README.md`
+- `scripts/prepare_pages.py`
+- `tests/test_generated_site.py`
+- `tests/test_prepare_pages.py`
+- `.superpowers/sdd/task-8-report.md`
+
+RED evidence:
+
+- `python -m pytest tests/test_generated_site.py tests/test_prepare_pages.py -q`
+  failed with 2 failures and 9 passes: the workflow still invoked Unix-only
+  `touch`, and Python reported `No module named scripts.prepare_pages`.
+
+Verification:
+
+- `python -m pytest tests/test_prepare_pages.py -q` — 1 passed.
+- `python -m pytest tests/test_generated_site.py -q` — 10 passed.
+- `python -m scripts.prepare_pages <temporary-html-directory>` — exit 0; the
+  temporary directory contained `.nojekyll`.
+- `python -m scripts.site_tasks html` — exit 0; Sphinx reported `build
+  succeeded`.
+- `git diff --check` — exit 0.
+
+Commit SHA: this report is included in the recovery fix commit; its final SHA
+is returned in the recovery implementer result.

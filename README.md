@@ -17,8 +17,8 @@ See [Credits and Licence](docs/credits-license.md) and [LICENSE](LICENSE).
 
 ## Building and publishing
 
-Install the pinned runtime and development dependencies, then run the same
-checks used by the GitHub Pages workflow:
+Install the pinned runtime and development dependencies, then run checks
+equivalent to those used by the GitHub Pages workflow:
 
 ```powershell
 python -m pytest -q
