@@ -12,3 +12,22 @@ table {
 a {
   overflow-wrap: anywhere;
 }
+
+.site-attribution-footer {
+  border-top: 1px solid #e1e4e5;
+  color: #6b6b6b;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
+
+.site-attribution-footer p {
+  margin-bottom: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .site-attribution-footer {
+    font-size: 0.9rem;
+  }
+}

@@ -8,6 +8,8 @@ from pathlib import Path
 
 import yaml
 
+from scripts.audit_migration import audit
+
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 
@@ -74,8 +76,13 @@ def test_navigation_and_source_map_skeleton_are_auditable() -> None:
     for entry in entries:
         assert {"source_heading", "source_page", "destination", "anchor", "migration_kind", "migrated", "reviewed"} <= entry.keys()
         destination = REPOSITORY_ROOT / "docs" / entry["destination"]
-        text = destination.read_text(encoding="utf-8")
-        assert f"<!-- source: pages {entry['source_page']}; headings: {entry['source_heading']} -->" in text
+        assert destination.is_file()
+
+    assert audit(
+        REPOSITORY_ROOT / "data" / "source-inventory.json",
+        REPOSITORY_ROOT / "data" / "source-map.yml",
+        REPOSITORY_ROOT / "docs",
+    ) == []
 
     destinations = {(entry["source_heading"].strip(), entry["source_page"]): entry["destination"] for entry in entries}
     assert destinations[("Project L’Arc", 67)] == "scenarios/project-larc.md"

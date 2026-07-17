@@ -1,6 +1,6 @@
 # Project L'Arc
 
-<!-- source: pages 67; headings: Project L'Arc  -->
+<!-- source: pages 67; headings: Project L’Arc  -->
 <a id="project-larc-67-1"></a>
 
 In Project L’Arc, Mei is basically a mandatory card. The SSR is much better than the R due to the unique effect allowing her to show up in two trainings at once. Ideally she should be at 1LB for the Skill Point Bonus, but 0LB works. If you don’t have her and can’t borrow her, you can replace her with a Wisdom or another Friend card, though the results will be noticeably worse.
@@ -27,7 +27,7 @@ When you get to the longest distances, you need more Stamina than inherits can g
 
 Stat Goal: 1400/1200/1000/900/1000
 
-<!-- source: pages 105; headings: Advanced Training Strategy (L'Arc)  -->
+<!-- source: pages 105; headings: Advanced Training Strategy (L’Arc)  -->
 <a id="advanced-training-strategy-larc-105-1"></a>
 
 ## Advanced Training Strategy (L’Arc)

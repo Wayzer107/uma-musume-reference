@@ -5,6 +5,8 @@ import re
 
 import yaml
 
+from scripts.audit_migration import audit
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -89,3 +91,59 @@ def test_task_six_review_corrections_preserve_link_lists_chart_and_emote_asset()
     assert "| Runner | Leader | Betweener | Chaser |" in training
     assert "![Japanese in-game emote translation reference]" in community
     assert (ROOT / "docs" / "_static" / "images" / "community" / "emote-translations.png").is_file()
+
+
+def test_attribution_and_cc_by_nc_license_are_complete() -> None:
+    license_text = (ROOT / "LICENSE").read_text(encoding="utf-8")
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    credits = (ROOT / "docs" / "credits-license.md").read_text(encoding="utf-8")
+
+    assert "Creative Commons Attribution-NonCommercial 4.0 International Public License" in license_text
+    assert "Section 1 — Definitions" in license_text
+    for text in (readme, credits):
+        for required in ("Erzzy", "celery", "KuromiAK", "Ko-fi", "CC BY-NC 4.0"):
+            assert required in text
+        assert "https://ko-fi.com/erzzy" in text
+        assert "https://creativecommons.org/licenses/by-nc/4.0/" in text
+
+
+def test_layout_footer_is_configured_for_every_rendered_page() -> None:
+    layout = (ROOT / "docs" / "_templates" / "layout.html").read_text(encoding="utf-8")
+    conf = (ROOT / "docs" / "conf.py").read_text(encoding="utf-8")
+    css = (ROOT / "docs" / "_static" / "custom.css").read_text(encoding="utf-8")
+
+    assert '{% extends "!layout.html" %}' in layout
+    assert "site-attribution-footer" in layout
+    assert "Erzzy" in layout
+    assert "templates_path" in conf
+    assert ".site-attribution-footer" in css
+
+
+def test_strict_audit_is_complete_and_preserves_each_source_url() -> None:
+    inventory_path = ROOT / "data" / "source-inventory.json"
+    assert audit(inventory_path, ROOT / "data" / "source-map.yml", ROOT / "docs") == []
+
+    inventory = __import__("json").loads(inventory_path.read_text(encoding="utf-8"))
+    source = "\n".join(path.read_text(encoding="utf-8") for path in ROOT.joinpath("docs").rglob("*.md"))
+    assert all(item["url"] in source for item in inventory["urls"])
+
+
+def test_all_local_images_and_internal_fragments_resolve() -> None:
+    documents = list(ROOT.joinpath("docs").rglob("*.md"))
+    anchors: dict[Path, set[str]] = {}
+    for document in documents:
+        content = document.read_text(encoding="utf-8")
+        anchors[document.resolve()] = set(re.findall(r'<a id="([^"]+)"></a>', content))
+
+    for document in documents:
+        content = document.read_text(encoding="utf-8")
+        for target in re.findall(r"!?\[[^]]*\]\(([^)]+)\)", content):
+            target = target.strip("<>").split(maxsplit=1)[0]
+            if "://" in target or target.startswith("mailto:"):
+                continue
+            path_text, separator, fragment = target.partition("#")
+            target_path = (document.parent / path_text).resolve() if path_text else document.resolve()
+            if path_text:
+                assert target_path.is_file(), f"missing local target {target} in {document}"
+            if separator:
+                assert fragment in anchors.get(target_path, set()), f"missing fragment {target} in {document}"

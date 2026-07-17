@@ -34,7 +34,7 @@ def _heading_identities(headings: list[dict]) -> tuple[dict[tuple[str, int, int]
     title_counts: dict[str, int] = {}
     occurrences: dict[tuple[str, int], int] = {}
     for heading in headings:
-        title = _identifier(heading["title"])
+        title = _normalize_identifier(heading["title"])
         page = heading["page"]
         base = (title, page)
         occurrence = occurrences.get(base, 0) + 1
@@ -46,10 +46,10 @@ def _heading_identities(headings: list[dict]) -> tuple[dict[tuple[str, int, int]
 
 def _heading_label(heading: dict, occurrence: int, title_counts: dict[str, int], page_occurrences: dict[tuple[str, int], int]) -> str:
     title = heading["title"]
-    if title_counts[_identifier(title)] == 1:
+    if title_counts[_normalize_identifier(title)] == 1:
         return title
     label = f"{title} (page {heading['page']})"
-    return f"{label}, occurrence {occurrence}" if page_occurrences[(_identifier(title), heading["page"])] > 1 else label
+    return f"{label}, occurrence {occurrence}" if page_occurrences[(_normalize_identifier(title), heading["page"])] > 1 else label
 
 
 def audit(inventory_path: Path, map_path: Path, docs_path: Path, allow_incomplete: bool = False) -> list[str]:
@@ -67,9 +67,9 @@ def audit(inventory_path: Path, map_path: Path, docs_path: Path, allow_incomplet
         if not isinstance(page, int) or page < start_page or page > end_page:
             diagnostics.append(f"pre-scope source page: {title} ({page})")
         occurrence = entry.get("source_occurrence", 1)
-        key = (_identifier(title), page, occurrence)
+        key = (_normalize_identifier(title), page, occurrence)
         grouped.setdefault(key, []).append(entry)
-        if _identifier(title) not in title_counts:
+        if _normalize_identifier(title) not in title_counts:
             diagnostics.append(f"unknown heading: {title}")
         elif key not in expected:
             diagnostics.append(f"incorrect source identity: {title} (page {page}, occurrence {occurrence})")
@@ -94,7 +94,7 @@ def audit(inventory_path: Path, map_path: Path, docs_path: Path, allow_incomplet
             diagnostics.append(f"missing anchor: {title}")
         page = entry.get("source_page")
         provenance = f"<!-- source: pages {page}; headings:"
-        if not text or provenance not in text or _identifier(title) not in _identifier(text):
+        if not text or provenance not in text or _normalize_identifier(title) not in _normalize_identifier(text):
             diagnostics.append(f"missing provenance: {title}")
         if not allow_incomplete and (not entry.get("migrated") or not entry.get("reviewed")):
             diagnostics.append(f"incomplete mapping: {title}")
@@ -107,6 +107,23 @@ def audit(inventory_path: Path, map_path: Path, docs_path: Path, allow_incomplet
         if url["url"] not in all_docs:
             diagnostics.append(f"missing URL: {url['url']}")
     return sorted(set(diagnostics))
+
+
+def _identifier(value: str) -> str:
+    """Normalize apostrophe variants used by PDF extraction and Markdown."""
+    return value.translate(str.maketrans({"’": "'", "‘": "'", "â€™": "'", "â€˜": "'"}))
+
+
+def _normalize_identifier(value: str) -> str:
+    """Normalize apostrophe variants without depending on console encoding."""
+    mojibake_right = chr(0x00E2) + chr(0x20AC) + chr(0x2122)
+    mojibake_left = chr(0x00E2) + chr(0x20AC) + chr(0x02DC)
+    return (
+        value.replace(chr(0x2019), "'")
+        .replace(chr(0x2018), "'")
+        .replace(mojibake_right, "'")
+        .replace(mojibake_left, "'")
+    )
 
 
 def main() -> int:
