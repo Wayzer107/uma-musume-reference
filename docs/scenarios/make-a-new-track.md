@@ -9,19 +9,51 @@ Race Bonus is an important stat in MANT, though you can do without it. Ideally y
 
 Use this build when you’re just starting the game. Stat Goal: 1200/500-700/1200/300/400. Inherit Power or Wisdom, and for Mile/Dirt, a small amount of Stamina. If your Speed cards are good enough to reach 1200 Speed with 3 Speed cards, then use 3 Power cards to cap both easier. Otherwise, stick to 4 Speed cards until you do more card pulls.
 
+```{image} ../_static/images/scenarios/mant-short-mile-dirt-starter-build.png
+:alt: Make a New Track starter support-card build for short, mile, and dirt
+```
+
 Once you get MLB Int SRs, you can use this. If the uma has 20% Speed Bonus, then use 1 Speed card. Otherwise, use 2 Speed cards. Stat Goal: 1200/500-700/1000/300/1200. Inherit Power, and for Mile/Dirt, a small amount of Stamina. You can also borrow MLB Fine Motion or Nice Nature here if you have strong Speed cards.
 
+```{image} ../_static/images/scenarios/mant-short-mile-dirt-wisdom-build.png
+:alt: Make a New Track wisdom support-card build for short, mile, and dirt
+```
+
 Guts build require some specific cards. You’ll ideally want MLB Sirius Symboli and MLB Admire Vega. The Urara from the Friendship Shop is good too. Stat Goal: 1200/400/1000/1000/1000. Inherit Power, or some Speed if you don’t have Speed bonus Guts cards. Wisdom inherit is fine. You can also borrow Ines Fujin here instead of Matikanefukukitaru, if you have another strong Speed card.
+
+```{image} ../_static/images/scenarios/mant-short-mile-dirt-guts-build.png
+:alt: Make a New Track guts support-card build for short, mile, and dirt
+```
 
 ## Mid / Long
 
 Use this build when you’re just starting the game. Stat Goal: 1200/see chart/800/400/400. Refer to the Required Stamina Chart. Creek gives a Gold Recovery. You can get less Stamina if your uma or other cards also give some. Inherit Power or Stamina.
 
+```{image} ../_static/images/scenarios/mant-mid-long-starter-build.png
+:alt: Make a New Track starter support-card build for mid and long distances
+```
+
 Use this build once you get MLB SRs. Stat Goal: 1200/see chart/800/400/1000. If the uma has 20% or higher Stamina Bonus, you can get away with only Creek. Any lower and you should take Riko along. Team Sirius shouldn’t be taken at the same time as Riko, but can be taken for umas who don’t have any Speed bonus. Inherit Power and some Stamina.
+
+```{image} ../_static/images/scenarios/mant-mid-long-sr-build.png
+:alt: Make a New Track MLB SR support-card build for mid and long distances
+```
 
 This is another possible build. Stat Goal: 1200/see chart/1200/400/1000. You shouldn’t take Team Sirius and Riko together. For high Speed bonus umas, you can also do 2 Power 1 Speed 2 Int Riko. You can borrow a strong card for whichever stat you have the weakest cards in. Inherit Stamina.
 
+```{image} ../_static/images/scenarios/mant-mid-long-power-build.png
+:alt: Make a New Track power support-card build for mid and long distances
+```
+
 This build is also doable in Mid/Long but isn’t as popular. Stat Goal: 1200/600/1000/1000/1000. You’ll want to be able to get gold recoveries from the Wisdom or Guts cards, such as from Ines Fujin Guts for Runners or Narita Taishin / Satono Diamond Wisdom for Chasers / Betweeners. Or, your uma could have the recoveries from awakening. Inherit Stamina and Power.
+
+```{image} ../_static/images/scenarios/mant-short-mile-dirt-guts-build.png
+:alt: Make a New Track alternate guts support-card build for mid and long distances
+```
+
+```{image} ../_static/images/scenarios/mant-mid-long-guts-build.png
+:alt: Make a New Track guts support-card build for mid and long distances
+```
 
 ## Race Bonus Build
 
@@ -46,12 +78,24 @@ Build up a good stock of items and then use them to make the summer trainings an
 
 To get high training stats, you’ll use a megaphone, then use the ankle weights on turns with good rainbows to stack up the bonuses even higher. You can use the whistles to fish for rainbows. Use the golden hammers that give +35% race bonus to use in the final three races for a big boost in stats and skill points. The green jelly gives +100 Energy and -1 Motivation. Combine it with a +1 Motivation cupcake for an easy full heal. You can ignore the max energy items and the fan bonus glowsticks.
 
+```{image} ../_static/images/scenarios/mant-training-items.png
+:alt: Make a New Track training-item examples
+```
+
 <!-- source: pages 91; headings: Schedules  -->
 <a id="schedules-91-1"></a>
 
 ## Schedules
 
-You also get extra stats for completing certain nicknames. Here are some race routes for each type of uma to maximize the number of nicknames while racing enough. Any G2 or G3 shown is a placeholder. On those days, do whatever G2/G3 has a rival or is for your ending distance. If you’re training for Mile, prefer Mile rivals, and so on. G2s and G3s give the same rewards. G1 > Rival > Matching distance.
+You also get extra stats for completing certain nicknames. Here are some race routes for each type of uma to maximize the number of nicknames while racing enough. Any G2 or G3 shown is a placeholder. On those days, do whatever G2/G3 has a rival or is for your ending distance. If you’re training for Mile, prefer Mile rivals, and so on. G2s and G3s give the same rewards. G1 > Rival > Matching distance. [The original schedule discussion](https://twitter.com/hosinoujisama/status/1499311510450888707?s=19), [nickname list](https://gametora.com/umamusume/nicknames), and [race list](https://gametora.com/umamusume/races) are preserved here.
+
+```{image} ../_static/images/scenarios/mant-short-mile-schedule.png
+:alt: Make a New Track short and mile nickname race schedule
+```
+
+```{image} ../_static/images/scenarios/mant-mid-long-schedule.png
+:alt: Make a New Track mid and long nickname race schedule
+```
 
 - Short + Mile Umas (eg Bakushin, Curren): Lightspeed Sprinter (30), Highspeed Miler (30), Virtuoso Sprinter (20).
 - Mile + Mid Umas (eg Dober, Vodka): Heroine (20), Princess Uma (20), Queen Uma (30), Highspeed Miler (30), Divine Speed Miler (Mile Straights hint).

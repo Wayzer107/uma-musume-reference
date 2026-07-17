@@ -5,6 +5,10 @@
 
 In Grandmasters, the builds are quite flexible. Generally, it’s 2 Speed, 2 Wisdom, Goddesses, and 1 anything else. Newer players can do 3 Speed 3 Wisdom, replacing one with Goddesses based on which they have stronger cards for. Throne is better than MLB SR Wisdom cards. They can’t stack on the same training with Goddesses, so using them together is worse than bringing an MLB SSR.
 
+```{image} ../_static/images/scenarios/grandmasters-flexible-build.png
+:alt: Flexible Grandmasters support-card build
+```
+
 You’ll then inherit whatever you don’t bring cards for. If you have Power cards, inherit Guts or Stamina. If you have Stamina cards, inherit Power, and so on.
 
 Here are some examples, but the deck building is very flexible:
@@ -69,4 +73,4 @@ Blue’s hints are given for the strategy you used in the race, so make sure to 
 
 The Red buff affects secret events and these ending races. If you use the Red buff on Late December, you can get some insane stat gain. You can hold the Red buff near the end of the year to ensure you get this. Umas who have secret events related to Arima get crazy gains from this, like TM Opera O’s +10 All Stats from the Fall Triple Crown. The bonus is multiplicative with your Race Bonus, same as MANT hammers.
 
-As for the skill at the end, just pick Red and don’t think about it. [Here’s a more in-depth guide.](https://docs.google.com/document/d/1fWc31yOOD-3SMJQQ-Mjsj1S9M9iaZoQVvy5OGJw6en4/edit)
+As for the skill at the end, just pick Red and don’t think about it. [Here’s a more in-depth guide.](https://docs.google.com/document/d/1fWc31yOOD-3SMJQQ-Mjsj1S9M9iaZoQVvy5OGJw6en4/edit) [This source reference is also preserved.](https://twitter.com/zekkyosensei/status/1629038850021654529)

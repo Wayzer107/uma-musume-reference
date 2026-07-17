@@ -3,15 +3,23 @@
 <!-- source: pages 68; headings: Grand Live  -->
 <a id="grand-live-68-1"></a>
 
-Note that Scenario Link cards are very strong and should be used when possible: Agnes Tachyon, Smart Falcon, Mihono Bourbon, and Silence Suzuka. If Wisdom Tachyon is your strongest Wisdom card, use her and borrow Kitasan instead.
+Note that Scenario Link cards are very strong and should be used when possible: [Agnes Tachyon](https://gametora.com/umamusume/supports/20012-agnes-tachyon), [Smart Falcon](https://gametora.com/umamusume/supports/30017-smart-falcon), [Mihono Bourbon](https://gametora.com/umamusume/supports/30121-mihono-bourbon), and [Silence Suzuka](https://gametora.com/umamusume/supports/30076-silence-suzuka). If Wisdom Tachyon is your strongest Wisdom card, use her and borrow [Kitasan](https://gametora.com/umamusume/supports/30028-kitasan-black) instead. The original build references are [this image](https://pbs.twimg.com/media/Fu4DJgeaYAIVuWH?format=jpg&name=large) and [this image](https://media.discordapp.net/attachments/814322761253912587/1101883073211142278/image.png?width=450&height=426).
 
 ## Short/Mile (1000~1900m)
 
 If your Speed cards are very strong, and the uma has 20% Speed bonus, you can use two Speed cards. Otherwise, use three to reach 1600 Speed consistently. Inherit Guts in Short, Stam in Mile. Stat Goal: 1600/500~700/1000/600~800/1200.
 
+```{image} ../_static/images/scenarios/grand-live-short-mile-build.png
+:alt: Grand Live support-card build for short and mile distances
+```
+
 ## Mid/Short Long (2000~2600m)
 
 If you inherit Stamina and have a Gold Recovery, you don’t need the Stamina card and can go 3 Wisdom (or 3 Speed). If you inherit something else, add a Stamina card. Stat Goal: 1600/700~900/1000/600/1200.
+
+```{image} ../_static/images/scenarios/grand-live-mid-long-build.png
+:alt: Grand Live support-card builds for mid and short-long distances
+```
 
 ## Long (3000m+)
 

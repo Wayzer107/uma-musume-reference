@@ -48,3 +48,39 @@ def test_inherited_uniques_is_standalone_and_scenario_entries_are_complete() -> 
         if entry["destination"] in destinations:
             assert entry["migrated"] is True
             assert entry["reviewed"] is True
+
+
+def test_support_build_diagrams_and_source_links_are_preserved() -> None:
+    expected_images = {
+        "project-larc.md": ["project-larc-short-mid-build.png", "project-larc-long-build.png"],
+        "grandmasters.md": ["grandmasters-flexible-build.png"],
+        "grand-live.md": ["grand-live-short-mile-build.png", "grand-live-mid-long-build.png"],
+        "make-a-new-track.md": [
+            "mant-short-mile-dirt-starter-build.png", "mant-short-mile-dirt-wisdom-build.png",
+            "mant-short-mile-dirt-guts-build.png", "mant-mid-long-starter-build.png",
+            "mant-mid-long-sr-build.png", "mant-mid-long-power-build.png", "mant-mid-long-guts-build.png",
+            "mant-training-items.png", "mant-short-mile-schedule.png", "mant-mid-long-schedule.png",
+        ],
+    }
+    for page, images in expected_images.items():
+        text = (SCENARIOS / page).read_text(encoding="utf-8")
+        for image in images:
+            assert image in text
+            assert (ROOT / "docs" / "_static" / "images" / "scenarios" / image).is_file()
+
+    grand_live = (SCENARIOS / "grand-live.md").read_text(encoding="utf-8")
+    for url in [
+        "https://pbs.twimg.com/media/Fu4DJgeaYAIVuWH?format=jpg&name=large",
+        "https://media.discordapp.net/attachments/814322761253912587/1101883073211142278/image.png?width=450&height=426",
+        "https://gametora.com/umamusume/supports/20012-agnes-tachyon",
+        "https://gametora.com/umamusume/supports/30017-smart-falcon",
+        "https://gametora.com/umamusume/supports/30121-mihono-bourbon",
+        "https://gametora.com/umamusume/supports/30076-silence-suzuka",
+        "https://gametora.com/umamusume/supports/30028-kitasan-black",
+    ]:
+        assert url in grand_live
+    mant = (SCENARIOS / "make-a-new-track.md").read_text(encoding="utf-8")
+    assert "https://twitter.com/hosinoujisama/status/1499311510450888707?s=19" in mant
+    assert "https://gametora.com/umamusume/nicknames" in mant
+    assert "https://gametora.com/umamusume/races" in mant
+    assert "https://twitter.com/zekkyosensei/status/1629038850021654529" in (SCENARIOS / "grandmasters.md").read_text(encoding="utf-8")
