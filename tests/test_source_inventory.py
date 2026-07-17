@@ -15,6 +15,20 @@ def make_pdf(path: Path) -> None:
     document.save(path)
 
 
+def test_build_inventory_ignores_whitespace_only_outline_titles(tmp_path: Path) -> None:
+    from scripts.source_inventory import build_inventory
+
+    pdf_path = tmp_path / "fixture.pdf"
+    document = fitz.open()
+    document.new_page()
+    document.set_toc([[1, "Real heading", 1], [2, " \t", 1]])
+    document.save(pdf_path)
+
+    inventory = build_inventory(pdf_path, 1, 1)
+
+    assert inventory["headings"] == [{"title": "Real heading", "page": 1, "level": 1}]
+
+
 def test_build_inventory_uses_one_based_pages_and_preserves_uri(tmp_path: Path) -> None:
     from scripts.source_inventory import build_inventory
 

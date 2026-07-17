@@ -3,7 +3,7 @@
 <!-- source: pages 160; headings: Beginning Breeding Strategy  -->
 <a id="beginning-breeding-strategy-160-1"></a>
 
-# Beginning Breeding Strategy 
+## Beginning Breeding Strategy
  
 As a general rule the newest scenario mode will be the best for making parents because it’s 
 easier to maximise skill points and stats. 
@@ -48,7 +48,7 @@ necessary and doesn’t increase the chance of getting good factors in any way.
 <!-- source: pages 161; headings: Advanced Breeding Strategy  -->
 <a id="advanced-breeding-strategy-161-1"></a>
 
-# Advanced Breeding Strategy 
+## Advanced Breeding Strategy
 For additional reading I recommend Crazyfellow’s guide. 
  
 Parents are made and used to save skill points though hint levels and providing hints where the 
@@ -132,7 +132,7 @@ can settle with 2* blues if the other factors are good and then improve them lat
 <!-- source: pages 163; headings: Parents to Try Making  -->
 <a id="parents-to-try-making-163-1"></a>
 
-## Parents to Try Making 
+### Parents to Try Making
 Distance-Specific Parents 
 ● These are the most useful since raising a distance aptitude to S gives the greatest 
 benefit compared to surface and strat 
@@ -175,6 +175,6 @@ depending on the track.
 ● Having a full strat parent can free up your rental slot options since you aren’t heavily 
 reliant on a set mix of pinks for your second slot.
 
-## Source links
+### Source links
 
 - <https://docs.google.com/document/d/1Q3IJKbtkplmuY-PAJMNjYiLtasv0eU0aIBEqp8_C3tg/edit>

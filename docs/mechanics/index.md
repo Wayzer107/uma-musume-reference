@@ -3,7 +3,7 @@
 <!-- source: pages 218; headings: Skills  -->
 <a id="skills-218-1"></a>
 
-# Skills 
+## Skills
 https://gametora.com/umamusume/skills  
 Many skills will have a strategy or distance requirement, seen in angle brackets in the skill 
 description, such as ＜作戦・先行＞. Naturally, you shouldn’t take any skills that don’t match 
@@ -11,7 +11,7 @@ your strategy or distance, as they won’t do anything.
 <!-- source: pages 218; headings: Conditions  -->
 <a id="conditions-218-1"></a>
 
-## Conditions 
+### Conditions
 Every skill has certain conditions it must meet in order to be able to activate. After meeting 
 these conditions, if it’s not a green skill, it will do a check against your wisdom to see if the skill 
 activates. An @ indicates an “or” condition, while an & indicates an “and” condition. In the order 
@@ -49,7 +49,7 @@ is_overtake - This condition checks if you’re currently trying to pass another
 <!-- source: pages 219; headings: Green and Purple Skills  -->
 <a id="green-and-purple-skills-219-1"></a>
 
-## Green and Purple Skills 
+### Green and Purple Skills
  
 The green skills grant you a small buff to your stats if you meet their conditions. The purple ones 
 are the opposite, giving a small penalty. These are typically the lowest-priority skills to purchase. 
@@ -79,7 +79,7 @@ bonus.
 <!-- source: pages 220; headings: Blue (Recovery) Skills  -->
 <a id="blue-recovery-skills-220-1"></a>
 
-## Blue (Recovery) Skills 
+### Blue (Recovery) Skills
  
 Recovery skills, as the name implies, restores your uma’s HP during the race. Golden 
 recoveries will restore 5.5% of your HP, while white recoveries restore 1.5%. As such, golden 
@@ -91,7 +91,7 @@ could trigger at the start or the end of the race where they have less impact.
 <!-- source: pages 220; headings: Gold Recovery Rankings  -->
 <a id="gold-recovery-rankings-220-1"></a>
 
-### Gold Recovery Rankings 
+#### Gold Recovery Rankings
 Best 
 These skills activate consistently at good times. 
 ● Arc Maestro, Big Eater, Race Planner, Miracle Step, Calm and Composed, Wisdom Eye, 
@@ -117,13 +117,11 @@ These skills activate in the final leg, so they help a bit but aren’t ideal si
 your spurt every time. 
 ● Fight or Flight (activates at low HP),
 
-<!-- source: pages 220; headings:   -->
-<a id="source-heading-220-1"></a>
 
 <!-- source: pages 221; headings: Red (Debuff) Skills  -->
 <a id="red-debuff-skills-221-1"></a>
 
-## Red (Debuff) Skills 
+### Red (Debuff) Skills
  
 These skills affect the other umas in the race. They won’t affect friendly umas, so don’t worry 
 about sabotaging your own teammates with them. 
@@ -138,7 +136,7 @@ Acceleration down, kakari extension, HP down, Vision down.
 <!-- source: pages 221; headings: Orange Skills  -->
 <a id="orange-skills-221-1"></a>
 
-## Orange Skills 
+### Orange Skills
  
 The first two icons here are for Speed and Acceleration, respectively. The best are the ones with 
 good activation times and long durations. You can find a chart of each speed skill’s efficiency in 
@@ -161,7 +159,7 @@ debuffed) due to the hard cap on vision being set at the same distance as the de
 <!-- source: pages 222; headings: Aoharu Skills  -->
 <a id="aoharu-skills-222-1"></a>
 
-## Aoharu Skills 
+### Aoharu Skills
 The skills you get from the Aoharu scenario have effectiveness based on your team’s total stats. 
 Unless you’re in a mode where you race alone or low in the Stadium rankings, you will usually 
 have three umas on your team. The skill you get is picked from your team’s highest ranked 
@@ -191,7 +189,7 @@ Multiplier
 <!-- source: pages 222; headings: Unique Skills  -->
 <a id="unique-skills-222-1"></a>
 
-## Unique Skills 
+### Unique Skills
 Unique Skills are unique to each uma. If the uma is 3 star or better, she can pass them down 
 through inheritance. However, unique skills passed down this way are much worse, and their 
 price prevents them from being an appealing option. They’re essentially white skills with weird 
@@ -216,11 +214,11 @@ it’s increased by 1% on the first level up, then 3% on each subsequent level u
 <!-- source: pages 223; headings: Calculating Effectiveness of Skills  -->
 <a id="calculating-effectiveness-of-skills-223-1"></a>
 
-## Calculating Effectiveness of Skills 
+### Calculating Effectiveness of Skills
 <!-- source: pages 223; headings: Speed Skills  -->
 <a id="speed-skills-223-1"></a>
 
-### Speed Skills 
+#### Speed Skills
 Speed is simple to calculate. Distance is speed multiplied by time, so we can multiply the skill’s 
 effectiveness by the duration. Note that the duration is multiplied by track length / 1000, so on 
 longer tracks, the effectiveness will go up. 
@@ -239,7 +237,7 @@ In 2400m, * 2.4 = 1.8m
 <!-- source: pages 223; headings: Acceleration Skills  -->
 <a id="acceleration-skills-223-1"></a>
 
-### Acceleration Skills 
+#### Acceleration Skills
 Acceleration is more complicated. You have to calculate how long you’d normally take to 
 accelerate to top speed, as well as how much distance you cover in that time, then compare 
 that to the numbers when accelerating. For these examples we’ll assume 1200 Speed and 1000 
@@ -306,11 +304,11 @@ Total = 241.37m, difference = 6.37m
 <!-- source: pages 225; headings: Stadium PvP Skill Rankings  -->
 <a id="stadium-pvp-skill-rankings-225-1"></a>
 
-# Stadium PvP Skill Rankings 
+## Stadium PvP Skill Rankings
 <!-- source: pages 225; headings: Categories  -->
 <a id="categories-225-1"></a>
 
-## Categories 
+### Categories
 Best - These skills should always be able to activate, wisdom allowing. 
 Good - These skills have a condition that means they won’t always activate, but they should still 
 activate most of the time. 
@@ -329,12 +327,12 @@ this chart.
 <!-- source: pages 225; headings: Generic Green Skills  -->
 <a id="generic-green-skills-225-1"></a>
 
-## Generic Green Skills 
+### Generic Green Skills
 Refer to the Races section for your target distance. 
 <!-- source: pages 225; headings: Generic Blue Skills  -->
 <a id="generic-blue-skills-225-1"></a>
 
-## Generic Blue Skills 
+### Generic Blue Skills
 Best 
 Corner Recovery - コーナー回復○ / Arc Maestro - 円弧のマエストロ 
 Straight Recovery - 直線回復 / Breath of Fresh Air - 好転一息 
@@ -351,7 +349,7 @@ Keep the Pace - ペースキープ / Indomitable Heart - 不屈の心
 <!-- source: pages 226; headings: Generic Orange Skills  -->
 <a id="generic-orange-skills-226-1"></a>
 
-## Generic Orange Skills 
+### Generic Orange Skills
 These rankings are all based on activation frequency, which is ideal only for Stadium. For actual 
 strength, for e.g. Champion’s Meeting, look at them alongside this chart. 
  
@@ -386,7 +384,7 @@ Slight Detour - 垂れウマ回避 / Non-stop Girl - ノンストップガール
 <!-- source: pages 226; headings: Generic Red Skills  -->
 <a id="generic-red-skills-226-1"></a>
 
-## Generic Red Skills 
+### Generic Red Skills
 Basically all of these will activate consistently, except for the Frantic and Trick ones which 
 require an opponent to suffer from kakari (~15% chance per uma). The ones targeting Chasers 
 will work less in Short / Mile / Dirt, since Chasers are rarer in those distances. 
@@ -397,7 +395,7 @@ Trick (Back) - トリック（後）will obviously be better for betweeners or c
 <!-- source: pages 227; headings: Runner Skills  -->
 <a id="runner-skills-227-1"></a>
 
-## Runner Skills 
+### Runner Skills
 Best 
 Runner’s Tricks - 逃げのコツ○ (do not double circle) 
 Runner’s Corner - 逃げコーナー○ (do not double circle) 
@@ -418,7 +416,7 @@ Restart - リスタート
 <!-- source: pages 227; headings: Leader Skills  -->
 <a id="leader-skills-227-1"></a>
 
-## Leader Skills 
+### Leader Skills
 Best 
 Leader’s Tricks - 先行のコツ○ (do not double circle) 
 Nutritional Supplements - 栄養補給 / Big Eater - 食いしん坊 
@@ -441,7 +439,7 @@ Redo - まき直し / Unbreakable Spirit - くじけぬ精神
 <!-- source: pages 228; headings: Betweener Skills  -->
 <a id="betweener-skills-228-1"></a>
 
-## Betweener Skills 
+### Betweener Skills
 Best 
 Betweener’s Tricks - 差しのコツ○ (do not double circle) 
 A Little Break - 小休憩 / Relax - リラックス 
@@ -464,7 +462,7 @@ Sharp Gaze - 鋭い眼光 / Watching All Directions - 八方にらみ
 <!-- source: pages 228; headings: Chaser Skills  -->
 <a id="chaser-skills-228-1"></a>
 
-## Chaser Skills 
+### Chaser Skills
 Best 
 Chaser’s Tricks - 追込のコツ○ (do not double circle) 
 Chaser’s Straights - 追込直線○ (do not double circle) 
@@ -483,13 +481,11 @@ Sightlines - まなざし / A Passionate Gaze - 熱いまなざし
 Serene - 冷静 / Calm and Collected - 冷静沈着 
 Master Trickster - 仕掛け抜群 / Storm and Stress - 疾風怒濤
 
-<!-- source: pages 228; headings:   -->
-<a id="source-heading-228-1"></a>
 
 <!-- source: pages 229; headings: Dirt Skills  -->
 <a id="dirt-skills-229-1"></a>
 
-## Dirt Skills 
+### Dirt Skills
 Best for All 
 Front Row Aim - 前列狙い / Aim For The Front Row! - 狙うは最前列！ 
 Skillful Step 踏み込み上手 / Outstanding Step 抜群の踏み込み (if you have at least 1000 power) 
@@ -512,7 +508,7 @@ BC | Sandstorm Practice - 砂塵慣れ
 <!-- source: pages 229; headings: Short Skills  -->
 <a id="short-skills-229-1"></a>
 
-## Short Skills 
+### Short Skills
 Best for All 
 Short Distance Straights - 短距離直線○ (do not double circle) 
 Short Distance Corners - 短距離コーナー○ (do not double circle) 
@@ -533,7 +529,7 @@ Big Lead - 大きなリード / Overwhelming Lead - 圧倒的リード
 <!-- source: pages 230; headings: Mile Skills  -->
 <a id="mile-skills-230-1"></a>
 
-## Mile Skills 
+### Mile Skills
 Best for All 
 Mile Straights - マイル直線○ (do not double circle) 
 Mile Corners - マイルコーナー○ (do not double circle) 
@@ -551,7 +547,7 @@ BC | Sufficient Spirit - 気合十分 / Unstoppable Force - 破竹の勢い
 <!-- source: pages 230; headings: Medium Skills  -->
 <a id="medium-skills-230-1"></a>
 
-## Medium Skills 
+### Medium Skills
 Best for All 
 Medium Distance Straights - 中距離直線○ (do not double circle) 
 Medium Distance Corners - 中距離コーナー○ (do not double circle) 
@@ -572,13 +568,11 @@ BC | Tumbling Forward - 前のめり
 (BC) | Binding Chains - 束縛 / Monopolizer - 独占力 
 L(B) | All That There Is - ありったけ / Prepared to Die - 決死の覚悟
 
-<!-- source: pages 230; headings:   -->
-<a id="source-heading-230-1"></a>
 
 <!-- source: pages 231; headings: Long Skills  -->
 <a id="long-skills-231-1"></a>
 
-## Long Skills 
+### Long Skills
 Best for All 
 Long Distance Straights - 長距離直線○ (do not double circle) / Flash of Wind - 烈風一閃  
 Long Distance Corners - 長距離コーナー○ (do not double circle) 
@@ -599,7 +593,7 @@ Others
 <!-- source: pages 232; headings: Uma Racing Strategies  -->
 <a id="uma-racing-strategies-232-1"></a>
 
-# Uma Racing Strategies 
+## Uma Racing Strategies
 There are four different strategies in the game, five if you count Great Escape (Oonige) which is 
 a subset of Runner. These mostly dictate what parts of the race your uma tries the hardest in. 
  
@@ -653,7 +647,7 @@ are no Leaders too, then a Betweener, etc.
 <!-- source: pages 233; headings: Phase Multipliers  -->
 <a id="phase-multipliers-233-1"></a>
 
-## Phase Multipliers 
+### Phase Multipliers
 During each phase, there’s a multiplier on the uma’s speed and acceleration based on her 
 strategy. 
  
@@ -717,11 +711,11 @@ Chaser
 <!-- source: pages 234; headings: Races  -->
 <a id="races-234-1"></a>
 
-# Races 
+## Races
 <!-- source: pages 234; headings: How do they work?  -->
 <a id="how-do-they-work-234-1"></a>
 
-## How do they work? 
+### How do they work?
  
 Here’s an example image of a simple track from the simulator, of a Betweener uma in the Ibis 
 Summer Dash race. The blue line is the uma’s current speed. 
@@ -802,7 +796,7 @@ there is no corner, and therefore, no final straight.
 <!-- source: pages 237; headings: Gate Blocks  -->
 <a id="gate-blocks-237-1"></a>
 
-## Gate Blocks 
+### Gate Blocks
 There are eight gate blocks in a race that the umas start in. If there are more than eight umas, 
 then multiple umas will go into some blocks, starting from the outside. 
  
@@ -819,7 +813,7 @@ In Stadium, Lucky Seven is 2/12, Outer Gate is 6/12, and Inner Gate is 3/12.
 <!-- source: pages 237; headings: Secret Stat Checks  -->
 <a id="secret-stat-checks-237-1"></a>
 
-## Secret Stat Checks 
+### Secret Stat Checks
 There are secret stat checks on some courses. You will get a +5% speed bonus per 300 in said 
 stat. There’s a list of these here 
 https://twitter.com/umamusu_reveng/status/1377628403403272192. These aren’t mentioned in 
@@ -840,12 +834,12 @@ Speed Gain
 <!-- source: pages 237; headings: Technical Information  -->
 <a id="technical-information-237-1"></a>
 
-## Technical Information 
+### Technical Information
 Refer to this doc, written by KuromiAK, for the nitty gritty details of how racing works: 
 https://docs.google.com/document/d/15VzW9W2tXBBTibBRbZ8IVpW6HaMX8H0RP03kq6Az7X
 g/edit
 
-## Source links
+### Source links
 
 - <https://gametora.com/umamusume/skills>
 

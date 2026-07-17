@@ -75,3 +75,65 @@ def test_audit_requires_a_distinct_correct_page_mapping_for_repeated_titles(tmp_
 
     assert "duplicate mapping: Repeated (page 42)" in diagnostics
     assert "unmapped heading: Repeated (page 43)" in diagnostics
+
+
+def test_audit_rejects_provenance_bound_to_an_unrelated_anchor(tmp_path: Path) -> None:
+    from scripts.audit_migration import audit
+
+    document = """# Destination
+
+<!-- source: pages 42; headings: O’Brian -->
+<a id="unrelated"></a>
+
+<!-- source: pages 42; headings: Other -->
+<a id="obrien"></a>
+
+https://example.com/source
+"""
+    inventory, source_map, docs = write_fixture(tmp_path, [complete_entry()], document)
+
+    diagnostics = audit(inventory, source_map, docs)
+
+    assert "missing provenance: O'Brian" in diagnostics
+    assert "migrated without destination content: O'Brian" in diagnostics
+    assert "reviewed without destination content: O'Brian" in diagnostics
+
+
+def test_audit_rejects_same_page_provenance_for_the_wrong_heading(tmp_path: Path) -> None:
+    from scripts.audit_migration import audit
+
+    document = """# Destination
+
+<!-- source: pages 42; headings: Other -->
+<a id="obrien"></a>
+
+O’Brian
+https://example.com/source
+"""
+    inventory, source_map, docs = write_fixture(tmp_path, [complete_entry()], document)
+
+    assert "missing provenance: O'Brian" in audit(inventory, source_map, docs)
+
+
+def test_audit_rejects_blank_inventory_and_map_titles(tmp_path: Path) -> None:
+    from scripts.audit_migration import audit
+
+    blank = complete_entry(source_heading=" ", anchor="blank")
+    document = """# Destination
+
+<!-- source: pages 42; headings: -->
+<a id="blank"></a>
+
+https://example.com/source
+"""
+    inventory, source_map, docs = write_fixture(
+        tmp_path,
+        [blank],
+        document,
+        headings=[{"title": " ", "page": 42, "level": 1}],
+    )
+
+    diagnostics = audit(inventory, source_map, docs)
+
+    assert "blank inventory heading: page 42" in diagnostics
+    assert "blank mapped heading: page 42" in diagnostics

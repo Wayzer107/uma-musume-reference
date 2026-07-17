@@ -11,10 +11,6 @@ from pathlib import Path
 import yaml
 
 
-def _identifier(value: str) -> str:
-    return value.replace("’", "'").replace("‘", "'")
-
-
 def _entries(map_path: Path) -> list[dict]:
     loaded = yaml.safe_load(map_path.read_text(encoding="utf-8")) or []
     if isinstance(loaded, dict):
@@ -27,6 +23,22 @@ def _entries(map_path: Path) -> list[dict]:
 def _has_anchor(text: str, anchor: str) -> bool:
     escaped = re.escape(anchor)
     return bool(re.search(rf"(?:id=[\"']{escaped}[\"']|\({escaped}\)=|^#{{1,6}}\s+.*\{{#{escaped}\}})", text, re.MULTILINE))
+
+
+def _has_bound_provenance(text: str, page: int, title: str, anchor: str) -> bool:
+    """Return whether an exact source marker is immediately bound to its anchor."""
+    marker_and_anchor = re.compile(
+        r"<!--\s*source:\s*pages\s+(?P<page>\d+);\s*headings:\s*(?P<title>[^\r\n]*?)\s*-->"
+        r"\s*<a\s+id=[\"'](?P<anchor>[^\"']+)[\"']\s*></a>",
+        re.DOTALL,
+    )
+    expected_title = _normalize_identifier(title).strip()
+    return any(
+        int(match.group("page")) == page
+        and _normalize_identifier(match.group("title")).strip() == expected_title
+        and match.group("anchor") == anchor
+        for match in marker_and_anchor.finditer(text)
+    )
 
 
 def _heading_identities(headings: list[dict]) -> tuple[dict[tuple[str, int, int], dict], dict[str, int], dict[tuple[str, int], int]]:
@@ -61,9 +73,14 @@ def audit(inventory_path: Path, map_path: Path, docs_path: Path, allow_incomplet
     expected, title_counts, page_occurrences = _heading_identities(headings)
     diagnostics: list[str] = []
     grouped: dict[tuple[str, int, int], list[dict]] = {}
+    for heading in headings:
+        if not str(heading.get("title", "")).strip():
+            diagnostics.append(f"blank inventory heading: page {heading.get('page')}")
     for entry in entries:
         title = str(entry.get("source_heading", ""))
         page = entry.get("source_page")
+        if not title.strip():
+            diagnostics.append(f"blank mapped heading: page {page}")
         if not isinstance(page, int) or page < start_page or page > end_page:
             diagnostics.append(f"pre-scope source page: {title} ({page})")
         occurrence = entry.get("source_occurrence", 1)
@@ -93,12 +110,18 @@ def audit(inventory_path: Path, map_path: Path, docs_path: Path, allow_incomplet
         if not anchor or not text or not _has_anchor(text, str(anchor)):
             diagnostics.append(f"missing anchor: {title}")
         page = entry.get("source_page")
-        provenance = f"<!-- source: pages {page}; headings:"
-        if not text or provenance not in text or _normalize_identifier(title) not in _normalize_identifier(text):
+        bound_provenance = bool(
+            text
+            and isinstance(page, int)
+            and anchor
+            and title.strip()
+            and _has_bound_provenance(text, page, title, str(anchor))
+        )
+        if not bound_provenance:
             diagnostics.append(f"missing provenance: {title}")
         if not allow_incomplete and (not entry.get("migrated") or not entry.get("reviewed")):
             diagnostics.append(f"incomplete mapping: {title}")
-        content_present = bool(text and anchor and _has_anchor(text, str(anchor)) and provenance in text)
+        content_present = bool(text and anchor and _has_anchor(text, str(anchor)) and bound_provenance)
         if entry.get("migrated") and not content_present:
             diagnostics.append(f"migrated without destination content: {title}")
         if entry.get("reviewed") and not content_present:
@@ -107,11 +130,6 @@ def audit(inventory_path: Path, map_path: Path, docs_path: Path, allow_incomplet
         if url["url"] not in all_docs:
             diagnostics.append(f"missing URL: {url['url']}")
     return sorted(set(diagnostics))
-
-
-def _identifier(value: str) -> str:
-    """Normalize apostrophe variants used by PDF extraction and Markdown."""
-    return value.translate(str.maketrans({"’": "'", "‘": "'", "â€™": "'", "â€˜": "'"}))
 
 
 def _normalize_identifier(value: str) -> str:

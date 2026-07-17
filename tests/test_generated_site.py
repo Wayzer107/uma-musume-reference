@@ -17,9 +17,26 @@ def test_reviews_and_breeding_are_separate_in_navigation_order() -> None:
 
     reviews = (ROOT / "docs" / "reviews" / "index.md").read_text(encoding="utf-8")
     breeding = (ROOT / "docs" / "breeding" / "index.md").read_text(encoding="utf-8")
-    assert "# 1* Umas" in reviews
-    assert "# Beginning Breeding Strategy" in breeding
+    assert "## 1* Umas" in reviews
+    assert "## Beginning Breeding Strategy" in breeding
     assert "Beginning Breeding Strategy" not in reviews
+
+
+def test_consolidated_destinations_have_one_page_h1_and_nested_source_sections() -> None:
+    entries = yaml.safe_load((ROOT / "data" / "source-map.yml").read_text(encoding="utf-8"))
+    for relative_path in {entry["destination"] for entry in entries}:
+        text = (ROOT / "docs" / relative_path).read_text(encoding="utf-8")
+        assert len(re.findall(r"^# ", text, re.MULTILINE)) == 1, relative_path
+
+    expected_sections = {
+        "reviews/index.md": "## Uma Musume Reviews",
+        "breeding/index.md": "## Beginning Breeding Strategy",
+        "competitive/index.md": "## PvP - Stadium",
+        "mechanics/index.md": "## Skills",
+    }
+    for relative_path, expected_section in expected_sections.items():
+        text = (ROOT / "docs" / relative_path).read_text(encoding="utf-8")
+        assert expected_section in text
 
 
 def test_task_five_sections_are_not_duplicated_and_have_required_anchors() -> None:
@@ -151,6 +168,16 @@ def test_all_local_images_and_internal_fragments_resolve() -> None:
 
     for document in documents:
         content = document.read_text(encoding="utf-8")
+        for match in re.finditer(
+            r"^```\{image\}\s+(\S+)\s*$\n(?P<options>(?:(?::[^\n]*\n)|(?:\s*\n))*)```",
+            content,
+            re.MULTILINE,
+        ):
+            target = match.group(1)
+            options = match.group("options")
+            alt = re.search(r"^:alt:\s*(.+?)\s*$", options, re.MULTILINE)
+            assert alt and alt.group(1).strip(), f"missing image alt text for {target} in {document}"
+            assert (document.parent / target).resolve().is_file(), f"missing local image {target} in {document}"
         for target in re.findall(r"!?\[[^]]*\]\(([^)]+)\)", content):
             target = target.strip("<>").split(maxsplit=1)[0]
             if "://" in target or target.startswith("mailto:"):
