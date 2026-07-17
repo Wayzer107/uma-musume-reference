@@ -76,6 +76,15 @@ def destination_for(heading: dict) -> str:
     lower = title.lower()
     if "what uniques to inherit" in lower:
         return "uniques/index.md"
+    support_build_scenarios = {
+        "Project L’Arc": "project-larc.md",
+        "Grandmasters": "grandmasters.md",
+        "Grand Live": "grand-live.md",
+        "Aoharu": "aoharu.md",
+        "Make A New Track": "make-a-new-track.md",
+    }
+    if title in support_build_scenarios and page <= 70:
+        return f"scenarios/{support_build_scenarios[title]}"
     scenario_names = {
         "(ura)": "ura.md", "(aoharu)": "aoharu.md", "(mant)": "make-a-new-track.md",
         "(grand live)": "grand-live.md", "(grandmasters)": "grandmasters.md", "(l’arc)": "project-larc.md",
@@ -85,15 +94,18 @@ def destination_for(heading: dict) -> str:
             return f"scenarios/{filename}"
     if title in {"Run! Mecha Umamusume"} or any(key in lower for key in ["(u.a.f.)", "(gff)", "(ttl)", "(dyi)"]):
         return "scenarios/other-scenarios.md"
+    if 91 <= page <= 97:
+        return "scenarios/make-a-new-track.md"
+    if 98 <= page <= 102:
+        return "scenarios/grand-live.md"
+    if 108 <= page <= 109:
+        return "scenarios/aoharu.md"
     if 42 <= page <= 66:
         return "progression/index.md"
     if 67 <= page <= 74 or 214 <= page <= 217:
         return "support-cards/index.md"
-    if 75 <= page <= 86 or 106 <= page <= 122 or page == 213:
+    if 75 <= page <= 86 or 106 <= page <= 107 or 110 <= page <= 122 or page == 213:
         return "training/index.md"
-    if 87 <= page <= 105:
-        # The remaining scenario detail is deliberately consolidated with Aoharu.
-        return "scenarios/aoharu.md"
     if 123 <= page <= 159:
         return "reviews/index.md"
     if 160 <= page <= 163:

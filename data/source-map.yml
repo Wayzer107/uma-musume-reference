@@ -273,7 +273,7 @@
 - source_heading: 'Project L’Arc '
   source_page: 67
   source_occurrence: 1
-  destination: support-cards/index.md
+  destination: scenarios/project-larc.md
   anchor: project-larc-67-1
   migration_kind: internal
   migrated: false
@@ -281,7 +281,7 @@
 - source_heading: 'Grandmasters '
   source_page: 68
   source_occurrence: 1
-  destination: support-cards/index.md
+  destination: scenarios/grandmasters.md
   anchor: grandmasters-68-1
   migration_kind: internal
   migrated: false
@@ -289,7 +289,7 @@
 - source_heading: 'Grand Live '
   source_page: 68
   source_occurrence: 1
-  destination: support-cards/index.md
+  destination: scenarios/grand-live.md
   anchor: grand-live-68-1
   migration_kind: internal
   migrated: false
@@ -297,7 +297,7 @@
 - source_heading: 'Aoharu '
   source_page: 69
   source_occurrence: 1
-  destination: support-cards/index.md
+  destination: scenarios/aoharu.md
   anchor: aoharu-69-1
   migration_kind: internal
   migrated: false
@@ -305,7 +305,7 @@
 - source_heading: 'Make A New Track '
   source_page: 70
   source_occurrence: 1
-  destination: support-cards/index.md
+  destination: scenarios/make-a-new-track.md
   anchor: make-a-new-track-70-1
   migration_kind: internal
   migrated: false
@@ -481,7 +481,7 @@
 - source_heading: 'Schedules '
   source_page: 91
   source_occurrence: 1
-  destination: scenarios/aoharu.md
+  destination: scenarios/make-a-new-track.md
   anchor: schedules-91-1
   migration_kind: internal
   migrated: false
@@ -489,7 +489,7 @@
 - source_heading: 'Racing vs Training '
   source_page: 93
   source_occurrence: 1
-  destination: scenarios/aoharu.md
+  destination: scenarios/make-a-new-track.md
   anchor: racing-vs-training-93-1
   migration_kind: internal
   migrated: false
@@ -497,7 +497,7 @@
 - source_heading: 'Item Values '
   source_page: 96
   source_occurrence: 1
-  destination: scenarios/aoharu.md
+  destination: scenarios/make-a-new-track.md
   anchor: item-values-96-1
   migration_kind: internal
   migrated: false
@@ -513,7 +513,7 @@
 - source_heading: 'Tokens '
   source_page: 98
   source_occurrence: 1
-  destination: scenarios/aoharu.md
+  destination: scenarios/grand-live.md
   anchor: tokens-98-1
   migration_kind: internal
   migrated: false
@@ -521,7 +521,7 @@
 - source_heading: 'Lessons and Songs '
   source_page: 99
   source_occurrence: 1
-  destination: scenarios/aoharu.md
+  destination: scenarios/grand-live.md
   anchor: lessons-and-songs-99-1
   migration_kind: internal
   migrated: false
@@ -529,7 +529,7 @@
 - source_heading: 'Song Unlocks & Tier List '
   source_page: 100
   source_occurrence: 1
-  destination: scenarios/aoharu.md
+  destination: scenarios/grand-live.md
   anchor: song-unlocks-tier-list-100-1
   migration_kind: internal
   migrated: false
@@ -537,7 +537,7 @@
 - source_heading: 'Ideal Song Pattern '
   source_page: 102
   source_occurrence: 1
-  destination: scenarios/aoharu.md
+  destination: scenarios/grand-live.md
   anchor: ideal-song-pattern-102-1
   migration_kind: internal
   migrated: false
@@ -545,7 +545,7 @@
 - source_heading: ' '
   source_page: 102
   source_occurrence: 1
-  destination: scenarios/aoharu.md
+  destination: scenarios/grand-live.md
   anchor: source-heading-102-1
   migration_kind: internal
   migrated: false
@@ -618,7 +618,7 @@
 - source_heading: 'Detailed Scenario Info '
   source_page: 108
   source_occurrence: 1
-  destination: training/index.md
+  destination: scenarios/aoharu.md
   anchor: detailed-scenario-info-108-1
   migration_kind: internal
   migrated: false
@@ -626,7 +626,7 @@
 - source_heading: 'Aoharu Scenario '
   source_page: 108
   source_occurrence: 1
-  destination: training/index.md
+  destination: scenarios/aoharu.md
   anchor: aoharu-scenario-108-1
   migration_kind: internal
   migrated: false
@@ -634,7 +634,7 @@
 - source_heading: ' '
   source_page: 108
   source_occurrence: 1
-  destination: training/index.md
+  destination: scenarios/aoharu.md
   anchor: source-heading-108-1
   migration_kind: internal
   migrated: false
@@ -642,7 +642,7 @@
 - source_heading: 'Recorded Example Runs '
   source_page: 109
   source_occurrence: 1
-  destination: training/index.md
+  destination: scenarios/aoharu.md
   anchor: recorded-example-runs-109-1
   migration_kind: internal
   migrated: false

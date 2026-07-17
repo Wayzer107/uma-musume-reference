@@ -5,21 +5,6 @@
 <!-- source: pages 67; headings: Support Card Builds  -->
 <a id="support-card-builds-67-1"></a>
 
-<!-- source: pages 67; headings: Project L’Arc  -->
-<a id="project-larc-67-1"></a>
-
-<!-- source: pages 68; headings: Grandmasters  -->
-<a id="grandmasters-68-1"></a>
-
-<!-- source: pages 68; headings: Grand Live  -->
-<a id="grand-live-68-1"></a>
-
-<!-- source: pages 69; headings: Aoharu  -->
-<a id="aoharu-69-1"></a>
-
-<!-- source: pages 70; headings: Make A New Track  -->
-<a id="make-a-new-track-70-1"></a>
-
 <!-- source: pages 72; headings: Debuff Builds  -->
 <a id="debuff-builds-72-1"></a>
 

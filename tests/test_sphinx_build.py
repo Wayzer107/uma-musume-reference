@@ -3,6 +3,7 @@ from __future__ import annotations
 import subprocess
 import sys
 import json
+from collections import Counter
 from pathlib import Path
 
 import yaml
@@ -67,9 +68,22 @@ def test_navigation_and_source_map_skeleton_are_auditable() -> None:
 
     inventory = json.loads((REPOSITORY_ROOT / "data" / "source-inventory.json").read_text(encoding="utf-8"))
     entries = yaml.safe_load((REPOSITORY_ROOT / "data" / "source-map.yml").read_text(encoding="utf-8"))
-    assert len(entries) == len(inventory["headings"])
+    assert Counter((entry["source_heading"], entry["source_page"]) for entry in entries) == Counter(
+        (heading["title"], heading["page"]) for heading in inventory["headings"]
+    )
     for entry in entries:
         assert {"source_heading", "source_page", "destination", "anchor", "migration_kind", "migrated", "reviewed"} <= entry.keys()
         destination = REPOSITORY_ROOT / "docs" / entry["destination"]
         text = destination.read_text(encoding="utf-8")
         assert f"<!-- source: pages {entry['source_page']}; headings: {entry['source_heading']} -->" in text
+
+    destinations = {(entry["source_heading"].strip(), entry["source_page"]): entry["destination"] for entry in entries}
+    assert destinations[("Project L’Arc", 67)] == "scenarios/project-larc.md"
+    assert destinations[("Grandmasters", 68)] == "scenarios/grandmasters.md"
+    assert destinations[("Grand Live", 68)] == "scenarios/grand-live.md"
+    assert destinations[("Aoharu", 69)] == "scenarios/aoharu.md"
+    assert destinations[("Make A New Track", 70)] == "scenarios/make-a-new-track.md"
+    assert destinations[("Schedules", 91)] == "scenarios/make-a-new-track.md"
+    assert destinations[("Tokens", 98)] == "scenarios/grand-live.md"
+    assert destinations[("Detailed Scenario Info", 108)] == "scenarios/aoharu.md"
+    assert destinations[("Debuff Builds", 72)] == "support-cards/index.md"

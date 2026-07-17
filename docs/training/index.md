@@ -50,18 +50,6 @@
 <!-- source: pages 106; headings: Micro-optimizations  -->
 <a id="micro-optimizations-106-1"></a>
 
-<!-- source: pages 108; headings: Detailed Scenario Info  -->
-<a id="detailed-scenario-info-108-1"></a>
-
-<!-- source: pages 108; headings: Aoharu Scenario  -->
-<a id="aoharu-scenario-108-1"></a>
-
-<!-- source: pages 108; headings:   -->
-<a id="source-heading-108-1"></a>
-
-<!-- source: pages 109; headings: Recorded Example Runs  -->
-<a id="recorded-example-runs-109-1"></a>
-
 <!-- source: pages 110; headings: Stats  -->
 <a id="stats-110-1"></a>
 
