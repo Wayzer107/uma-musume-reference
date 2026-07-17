@@ -161,3 +161,36 @@ def test_all_local_images_and_internal_fragments_resolve() -> None:
                 assert target_path.is_file(), f"missing local target {target} in {document}"
             if separator:
                 assert fragment in anchors.get(target_path, set()), f"missing fragment {target} in {document}"
+
+
+def test_pages_workflow_builds_and_deploys_the_verified_static_site() -> None:
+    workflow_path = ROOT / ".github" / "workflows" / "pages.yml"
+    assert workflow_path.is_file()
+
+    workflow = yaml.safe_load(workflow_path.read_text(encoding="utf-8"))
+    assert workflow[True] == {"push": {"branches": ["main"]}, "workflow_dispatch": {}}
+    assert workflow["permissions"] == {"contents": "read", "pages": "write", "id-token": "write"}
+
+    build = workflow["jobs"]["build"]
+    assert build["permissions"] == {"contents": "read"}
+    build_steps = build["steps"]
+    assert {step.get("uses") for step in build_steps if "uses" in step} >= {
+        "actions/checkout@v6",
+        "actions/setup-python@v6",
+        "actions/configure-pages@v5",
+        "actions/upload-pages-artifact@v4",
+    }
+    assert any(step.get("with", {}).get("python-version") == "3.13" for step in build_steps)
+    commands = "\n".join(step.get("run", "") for step in build_steps)
+    assert "python -m pip install -r requirements.txt -r requirements-dev.txt" in commands
+    assert "python -m pytest -q" in commands
+    assert "python -m scripts.audit_migration --inventory data/source-inventory.json --map data/source-map.yml --docs docs" in commands
+    assert "python -m sphinx -W --keep-going -b html docs docs/_build/html" in commands
+    assert "touch docs/_build/html/.nojekyll" in commands
+    assert any(step.get("with", {}).get("path") == "docs/_build/html" for step in build_steps)
+
+    deploy = workflow["jobs"]["deploy"]
+    assert deploy["needs"] == "build"
+    assert deploy["permissions"] == {"pages": "write", "id-token": "write"}
+    assert deploy["environment"] == {"name": "github-pages", "url": "${{ steps.deployment.outputs.page_url }}"}
+    assert any(step.get("uses") == "actions/deploy-pages@v4" for step in deploy["steps"])

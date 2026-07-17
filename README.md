@@ -14,3 +14,18 @@ The adapted written content is available under [CC BY-NC 4.0](https://creativeco
 Third-party game artwork, screenshots, trademarks, and externally linked
 resources are excluded and remain subject to their respective owners' terms.
 See [Credits and Licence](docs/credits-license.md) and [LICENSE](LICENSE).
+
+## Building and publishing
+
+Install the pinned runtime and development dependencies, then run the same
+checks used by the GitHub Pages workflow:
+
+```powershell
+python -m pytest -q
+python -m scripts.audit_migration --inventory data/source-inventory.json --map data/source-map.yml --docs docs
+python -m scripts.site_tasks html
+```
+
+The workflow publishes only the verified `docs/_build/html` artifact when it
+runs on `main` or is started manually. GitHub Pages must be configured to use
+GitHub Actions before a repository deployment can occur.
