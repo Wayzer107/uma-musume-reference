@@ -2,4 +2,18 @@
 
 <!-- Theme: sphinx_rtd_theme -->
 
-This site is a reference for Uma Musume: Pretty Derby.
+```{toctree}
+:maxdepth: 2
+
+scenarios/index
+uniques/index
+reviews/index
+breeding/index
+competitive/index
+mechanics/index
+progression/index
+support-cards/index
+training/index
+community/index
+credits-license
+```
