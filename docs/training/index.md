@@ -106,7 +106,7 @@ Choose race energy rewards to avoid zero energy during a streak. Buy unwanted-bu
 <!-- source: pages 110; headings: Stats  -->
 <a id="stats-110-1"></a>
 
-Stats above 1200 have half value. Speed drives final-spurt speed, Stamina supplies HP, Power drives acceleration and hills, Guts reduces late-race HP use and supports spurt speed, and Wisdom affects skill procs, kakari, downhills, and target-speed variation. Formula references: https://www.wolframalpha.com/input/?i=y+%3D+%7C100+*+tan%280.017%29%7C+*+200+%2F+x%2C+x+from+350+to+1200 https://www.wolframalpha.com/input/?i=y+%3D+100+-+9000%2Fx%2C+x+from+200+to+1200 https://www.wolframalpha.com/input/?i=y+%3D+%286.5+%2F+log10%280.1*x%2B1%29%29%5E2%2C+x+from+200+to+800 https://www.wolframalpha.com/input/?i=y+%3D+0.3+%2B+%7C100+*+tan%28theta%29%7C+%2F+10%2C+theta+from+0+to+0.017453 https://www.wolframalpha.com/input/?i=y+%3D+x+%2F+5500+*+log10%28x+*+0.1%29%2C+x+from+200+to+1200
+Stats above 1200 have half value. Speed drives final-spurt speed, Stamina supplies HP, Power drives acceleration and hills, Guts reduces late-race HP use and supports spurt speed, and Wisdom affects skill procs, kakari, downhills, and target-speed variation. Formula references: <https://www.wolframalpha.com/input/?i=y+%3D+%7C100+*+tan%280.017%29%7C+*+200+%2F+x%2C+x+from+350+to+1200> <https://www.wolframalpha.com/input/?i=y+%3D+100+-+9000%2Fx%2C+x+from+200+to+1200> <https://www.wolframalpha.com/input/?i=y+%3D+%286.5+%2F+log10%280.1*x%2B1%29%29%5E2%2C+x+from+200+to+800> <https://www.wolframalpha.com/input/?i=y+%3D+0.3+%2B+%7C100+*+tan%28theta%29%7C+%2F+10%2C+theta+from+0+to+0.017453> <https://www.wolframalpha.com/input/?i=y+%3D+x+%2F+5500+*+log10%28x+*+0.1%29%2C+x+from+200+to+1200>
 
 
 ### Stamina vs Guts
@@ -119,7 +119,7 @@ Target Guts is 210 Short, 260 Mile/Dirt, 320 Mid, and 380–440 Long; below it, 
 <!-- source: pages 113; headings: HP  -->
 <a id="hp-113-1"></a>
 
-HP is track distance plus 0.8×Stamina×strategy modifier. Recovery skills restore a percentage of HP; Guts changes late-race consumption. https://www.wolframalpha.com/input/?i=y+%3D+1+%2B+%28200+%2F+sqrt%28600+*+x%29%29%2C+x+from+200+to+800
+HP is track distance plus 0.8×Stamina×strategy modifier. Recovery skills restore a percentage of HP; Guts changes late-race consumption. <https://www.wolframalpha.com/input/?i=y+%3D+1+%2B+%28200+%2F+sqrt%28600+*+x%29%29%2C+x+from+200+to+800>
 
 ### Stamina Calculator
 <!-- source: pages 114; headings: Stamina Calculator  -->

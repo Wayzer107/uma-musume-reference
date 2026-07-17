@@ -55,3 +55,28 @@ defects were observed through the available checks.
   this session. No visual result is claimed. Static verification did confirm
   one rendered H1 per mapped destination, successful image copying, nonempty
   MyST image alt text, and a warning-free Sphinx build.
+
+## Parent matrix and supplemental Training check
+
+The parent recovery session later completed all 28 representative desktop and
+mobile checks in headless Edge: zero missing images, missing alt text, H1
+errors, framework overlays, or relevant console events; navigation/footer
+present on every route; and Home → Scenario Guides navigation succeeded.
+Mobile Mechanics' one-pixel document metric had no visual or element offender
+and was treated as rounding.
+
+Mobile Training exposed two real offenders: formula URLs parsed into an
+unbreakable `<em>`, and a 521px Required Stamina table expanding beyond the
+viewport. After converting the formulas to explicit links and making each
+table a 100%-wide border-box scroll container, a focused 390px Edge/CDP probe
+observed:
+
+- first formula: `<a>`, right edge x=344;
+- table viewport: client width 321px, right edge x=349;
+- table content: scroll width 522px, retained behind local horizontal scroll;
+- body: `scrollWidth == clientWidth == 375`.
+
+No screenshot was added to the repository. The parent matrix runner should
+perform the final post-fix document-width confirmation because the isolated
+CDP override also included wider theme/off-canvas `documentElement` geometry
+unrelated to the two Training content offenders.

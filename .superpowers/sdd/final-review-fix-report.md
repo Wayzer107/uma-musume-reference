@@ -99,3 +99,43 @@ green.
 
 This report is included in the fix-wave commit. The commit SHA returned by the
 implementer is authoritative.
+
+## Supplemental rendered-QA overflow fix
+
+The parent QA session subsequently completed the 28-check desktop/mobile
+matrix in headless Edge. It observed zero missing images/alt text/H1 errors,
+zero framework overlays or relevant console events, navigation and footer on
+all routes, and a successful Home → Scenario Guides interaction. Its only
+actionable defect was horizontal overflow on mobile Training:
+
+- The Stats paragraph rendered a single unbreakable `<em>` because literal
+  `*` characters in bare WolframAlpha URLs were parsed as Markdown emphasis.
+- The Required Stamina table retained its intrinsic width instead of making
+  the table element itself the bounded scroll viewport.
+
+RED:
+
+- Added
+  `test_training_formula_links_and_tables_are_mobile_safe`.
+- `python -m pytest -q tests/test_generated_site.py -k training_formula_links_and_tables_are_mobile_safe`
+  — 1 failed because the formula URLs were not explicit autolinks.
+
+GREEN:
+
+- Wrapped all six WolframAlpha formula URLs in Markdown autolink delimiters.
+  Their exact outbound URL strings remain unchanged in source and rendered
+  `href` values for migration-audit coverage.
+- Added `box-sizing: border-box` and `width: 100%` to the existing block table
+  scroll rule; `overflow-x: auto` remains local to each table.
+- Focused test — 1 passed.
+- Fresh HTML inspection — formula references render as `<a>` elements, with
+  no URL-spanning `<em>`.
+- Focused headless Edge/CDP probe after the build:
+  formula tag `A`, formula right edge x=344; table client width 321px,
+  intrinsic/scroll width 522px, table right edge x=349. At the exact 390px
+  override, `body.scrollWidth == body.clientWidth == 375`, showing both
+  reported content offenders are contained. Chromium reported a wider
+  `documentElement` from separate theme/off-canvas geometry, so the parent
+  matrix runner remains the authoritative final document-width recheck.
+
+Supplemental commit: the SHA returned by the implementer is authoritative.

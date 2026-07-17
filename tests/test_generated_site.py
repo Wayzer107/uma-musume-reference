@@ -150,6 +150,21 @@ def test_layout_footer_is_configured_for_every_rendered_page() -> None:
     assert ".site-attribution-footer" in css
 
 
+def test_training_formula_links_and_tables_are_mobile_safe() -> None:
+    training = (ROOT / "docs" / "training" / "index.md").read_text(encoding="utf-8")
+    css = (ROOT / "docs" / "_static" / "custom.css").read_text(encoding="utf-8")
+    formula_urls = re.findall(r"https://www\.wolframalpha\.com/input/\?i=\S+", training)
+
+    assert formula_urls
+    assert all(f"<{url.strip('<>')}>" in training for url in formula_urls)
+    table_rule = re.search(r"table\s*\{(?P<body>.*?)\}", css, re.DOTALL)
+    assert table_rule
+    declarations = table_rule.group("body")
+    assert re.search(r"\bwidth:\s*100%\s*;", declarations)
+    assert re.search(r"\bbox-sizing:\s*border-box\s*;", declarations)
+    assert re.search(r"\boverflow-x:\s*auto\s*;", declarations)
+
+
 def test_strict_audit_is_complete_and_preserves_each_source_url() -> None:
     inventory_path = ROOT / "data" / "source-inventory.json"
     assert audit(inventory_path, ROOT / "data" / "source-map.yml", ROOT / "docs") == []
