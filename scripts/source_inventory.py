@@ -18,7 +18,7 @@ def build_inventory(pdf_path: Path, start_page: int, end_page: int) -> dict:
         headings = [
             {"title": title, "page": page, "level": level}
             for level, title, page in document.get_toc(simple=True)
-            if start_page <= page <= end_page
+            if start_page <= page <= end_page and title.strip()
         ]
         urls = []
         for page_number in range(start_page, end_page + 1):

@@ -70,14 +70,6 @@
   migration_kind: internal
   migrated: true
   reviewed: true
-- source_heading: ' '
-  source_page: 51
-  source_occurrence: 1
-  destination: progression/index.md
-  anchor: source-heading-51-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
 - source_heading: 'Finding Friends '
   source_page: 52
   source_occurrence: 1
@@ -222,14 +214,6 @@
   migration_kind: internal
   migrated: true
   reviewed: true
-- source_heading: ' '
-  source_page: 63
-  source_occurrence: 1
-  destination: progression/index.md
-  anchor: source-heading-63-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
 - source_heading: 'Support Card Tier Lists (Outdated) '
   source_page: 64
   source_occurrence: 1
@@ -243,14 +227,6 @@
   source_occurrence: 1
   destination: progression/index.md
   anchor: customizing-the-tier-lists-64-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
-- source_heading: ' '
-  source_page: 65
-  source_occurrence: 1
-  destination: progression/index.md
-  anchor: source-heading-65-1
   migration_kind: internal
   migrated: true
   reviewed: true
@@ -347,14 +323,6 @@
   source_occurrence: 1
   destination: training/index.md
   anchor: fan-goals-76-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
-- source_heading: ' '
-  source_page: 76
-  source_occurrence: 1
-  destination: training/index.md
-  anchor: source-heading-76-1
   migration_kind: internal
   migrated: true
   reviewed: true
@@ -542,14 +510,6 @@
   migration_kind: internal
   migrated: true
   reviewed: true
-- source_heading: ' '
-  source_page: 102
-  source_occurrence: 1
-  destination: scenarios/grand-live.md
-  anchor: source-heading-102-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
 - source_heading: 'Advanced Training Strategy (Grandmasters) '
   source_page: 103
   source_occurrence: 1
@@ -631,14 +591,6 @@
   migration_kind: internal
   migrated: true
   reviewed: true
-- source_heading: ' '
-  source_page: 108
-  source_occurrence: 1
-  destination: scenarios/aoharu.md
-  anchor: source-heading-108-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
 - source_heading: 'Recorded Example Runs '
   source_page: 109
   source_occurrence: 1
@@ -652,14 +604,6 @@
   source_occurrence: 1
   destination: training/index.md
   anchor: stats-110-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
-- source_heading: ' '
-  source_page: 112
-  source_occurrence: 1
-  destination: training/index.md
-  anchor: source-heading-112-1
   migration_kind: internal
   migrated: true
   reviewed: true
@@ -863,14 +807,6 @@
   migration_kind: internal
   migrated: true
   reviewed: true
-- source_heading: ' '
-  source_page: 159
-  source_occurrence: 1
-  destination: reviews/index.md
-  anchor: source-heading-159-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
 - source_heading: 'Beginning Breeding Strategy '
   source_page: 160
   source_occurrence: 1
@@ -1020,14 +956,6 @@
   source_occurrence: 1
   destination: competitive/index.md
   anchor: tips-for-open-league-a-172-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
-- source_heading: ' '
-  source_page: 173
-  source_occurrence: 1
-  destination: competitive/index.md
-  anchor: source-heading-173-1
   migration_kind: internal
   migrated: true
   reviewed: true
@@ -1231,27 +1159,11 @@
   migration_kind: internal
   migrated: true
   reviewed: true
-- source_heading: ' '
-  source_page: 196
-  source_occurrence: 1
-  destination: competitive/index.md
-  anchor: source-heading-196-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
 - source_heading: 'Long Skills '
   source_page: 197
   source_occurrence: 1
   destination: competitive/index.md
   anchor: long-skills-197-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
-- source_heading: ' '
-  source_page: 197
-  source_occurrence: 1
-  destination: competitive/index.md
-  anchor: source-heading-197-1
   migration_kind: internal
   migrated: true
   reviewed: true
@@ -1383,14 +1295,6 @@
   migration_kind: internal
   migrated: true
   reviewed: true
-- source_heading: ' '
-  source_page: 213
-  source_occurrence: 1
-  destination: training/index.md
-  anchor: source-heading-213-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
 - source_heading: 'Support Cards In Detail '
   source_page: 214
   source_occurrence: 1
@@ -1484,14 +1388,6 @@
   source_occurrence: 1
   destination: mechanics/index.md
   anchor: gold-recovery-rankings-220-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
-- source_heading: ' '
-  source_page: 220
-  source_occurrence: 1
-  destination: mechanics/index.md
-  anchor: source-heading-220-1
   migration_kind: internal
   migrated: true
   reviewed: true
@@ -1615,14 +1511,6 @@
   migration_kind: internal
   migrated: true
   reviewed: true
-- source_heading: ' '
-  source_page: 228
-  source_occurrence: 1
-  destination: mechanics/index.md
-  anchor: source-heading-228-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
 - source_heading: 'Betweener Skills '
   source_page: 228
   source_occurrence: 1
@@ -1652,14 +1540,6 @@
   source_occurrence: 1
   destination: mechanics/index.md
   anchor: short-skills-229-1
-  migration_kind: internal
-  migrated: true
-  reviewed: true
-- source_heading: ' '
-  source_page: 230
-  source_occurrence: 1
-  destination: mechanics/index.md
-  anchor: source-heading-230-1
   migration_kind: internal
   migrated: true
   reviewed: true

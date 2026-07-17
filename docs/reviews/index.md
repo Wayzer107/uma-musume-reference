@@ -3,7 +3,7 @@
 <!-- source: pages 123; headings: Uma Musume Reviews  -->
 <a id="uma-musume-reviews-123-1"></a>
 
-# Uma Musume Reviews 
+## Uma Musume Reviews
 This section will rate each uma and tell you how they’re ideally built. There will be many different 
 categories they can be rated for: Runner, Leader, Betweener, Chaser, Stadium, Debuffer, and 
 Parent. Aside from the Stadium category, the rest will be aimed towards Champion’s Meeting. 
@@ -47,7 +47,7 @@ section. If you’re not sure why acceleration is significant, check How Races W
 <!-- source: pages 124; headings: 1* Umas  -->
 <a id="1-umas-124-1"></a>
 
-## 1* Umas 
+### 1* Umas
 Sakura Bakushin O (1*) 
 Ratings: Leader 4 (Short), Stadium 4 (Short), Parent 2 
  
@@ -124,7 +124,7 @@ She’s also sometimes used for weird strategies due to having bad aptitudes.
 <!-- source: pages 125; headings: 2* Umas  -->
 <a id="2-umas-125-1"></a>
 
-## 2* Umas 
+### 2* Umas
 Matikanetannhauser (2*) 
 Ratings: Leader 3, Stadium 4 (Long), Parent 1 
  
@@ -217,7 +217,7 @@ Ratings: Leader/Betweener 3, Stadium 4, Parent 1
 <!-- source: pages 127; headings: 3* Umas  -->
 <a id="3-umas-127-1"></a>
 
-## 3* Umas 
+### 3* Umas
 Rice Shower (Original) 
 Ratings: Leader 2, Stadium 5 (Long), Parent 2 
  
@@ -1493,12 +1493,10 @@ Ratings: Leader 4, Stadium 4, Parent 1
 <!-- source: pages 159; headings: Most Recent Review (above)  -->
 <a id="most-recent-review-above-159-1"></a>
 
-## Most Recent Review (above)
+### Most Recent Review (above)
 
-<!-- source: pages 159; headings:   -->
-<a id="source-heading-159-1"></a>
 
-## Source links
+### Source links
 
 - <https://gametora.com/umamusume/characters>
 

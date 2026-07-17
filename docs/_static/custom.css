@@ -4,9 +4,11 @@ img {
 }
 
 table {
+  box-sizing: border-box;
   display: block;
   max-width: 100%;
   overflow-x: auto;
+  width: 100%;
 }
 
 a {

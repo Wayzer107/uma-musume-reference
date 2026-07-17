@@ -3,11 +3,11 @@
 <!-- source: pages 164; headings: PvP - Stadium  -->
 <a id="pvp-stadium-164-1"></a>
 
-# PvP - Stadium 
+## PvP - Stadium
 <!-- source: pages 164; headings: Format  -->
 <a id="format-164-1"></a>
 
-## Format 
+### Format
 PvP in this game starts as a series of five 1v1 races, but as you progress, it advances to a 
 series of five 3v3 races following the weekly promotions. Whoever has an uma place first in the 
 category wins that category. You win the match if you win 3 out of 5 categories or more. 
@@ -27,7 +27,7 @@ and so on. For more information on PvP scoring, see this article.
 <!-- source: pages 165; headings: 1 and 2 Star Teams  -->
 <a id="1-and-2-star-teams-165-1"></a>
 
-## 1 and 2 Star Teams 
+### 1 and 2 Star Teams
 While some distances have many umas that can fulfill them, others are quite limited. For an 
 example, here’s a setup that only uses 1 and 2 star umas. The “Nice Position” bonus points 
 make it desirable to have each uma on a team using a different strategy. 
@@ -69,7 +69,7 @@ or Taiki Shuttle. You can then use Mayano as a runner for Long/Medium.
 <!-- source: pages 166; headings: Promotion / Demotion  -->
 <a id="promotion-demotion-166-1"></a>
 
-## Promotion / Demotion 
+### Promotion / Demotion
 On the main screen for PvP, you’ll see something like this. 
  
 The golden number in the center (139,709) is your placement in your class. The number below 
@@ -84,7 +84,7 @@ Promotion/demotion happens on a weekly basis, at the daily reset on Monday JST.
 <!-- source: pages 166; headings: Items  -->
 <a id="items-166-1"></a>
 
-## Items 
+### Items
  
 From left to right: 
 -
@@ -103,12 +103,12 @@ conditions, while the sundae is useful for improving performance in general.
 <!-- source: pages 168; headings: Stadium Race Frequencies  -->
 <a id="stadium-race-frequencies-168-1"></a>
 
-## Stadium Race Frequencies 
+### Stadium Race Frequencies
 https://vtuberstart.com/umamusume-kyogijo  
 <!-- source: pages 168; headings: Short  -->
 <a id="short-168-1"></a>
 
-### Short 
+#### Short
 1000m: 8% 
 1200m: 54% 
 1400m: 38% 
@@ -128,7 +128,7 @@ Most common locations: 新潟, 阪神, 中京
 <!-- source: pages 168; headings: Mile  -->
 <a id="mile-168-1"></a>
 
-### Mile 
+#### Mile
 1500m: 5.3% 
 1600m: 36.7% 
 1800m: 58% 
@@ -148,7 +148,7 @@ Most common locations: 京都, 中山, 札幌
 <!-- source: pages 169; headings: Mid  -->
 <a id="mid-169-1"></a>
 
-### Mid 
+#### Mid
 2000m: 62.6% 
 2200m: 20% 
 2300m: 4.7% 
@@ -168,7 +168,7 @@ Most common locations: 新潟, 東京, 京都
 <!-- source: pages 169; headings: Long  -->
 <a id="long-169-1"></a>
 
-### Longchamp 2400m does not appear in the track rotation. 
+#### Longchamp 2400m does not appear in the track rotation.
 Long 
 2500m: 18% 
 2600m: 37.3% 
@@ -194,7 +194,7 @@ Most common locations: 東京, 京都, 中山
 <!-- source: pages 170; headings: Dirt  -->
 <a id="dirt-170-1"></a>
 
-### Dirt 
+#### Dirt
 1600m: 25% 
 1700m: 25% 
 1800m: 50% 
@@ -214,7 +214,7 @@ Most common locations: 船橋, 盛岡
 <!-- source: pages 170; headings: Other Qualities  -->
 <a id="other-qualities-170-1"></a>
 
-### Other Qualities 
+#### Other Qualities
 Seasons 
 Spring: 40%, Summer: 22%, Fall: 12%, Winter: 26% 
  
@@ -232,7 +232,7 @@ Mid and Long.
 <!-- source: pages 171; headings: PvP - Champion’s Meeting  -->
 <a id="pvp-champions-meeting-171-1"></a>
 
-# PvP - Champion’s Meeting 
+## PvP - Champion’s Meeting
  
 Champion’s Meeting is a monthly 3v3v3 PvP tournament where every race takes place on the 
 same track, so you can make highly specialized umas. The rewards are very good. Shown 
@@ -242,7 +242,7 @@ You can use this site to simulate the specific track. http://race.wf-calc.net/#/
 <!-- source: pages 171; headings: Brackets  -->
 <a id="brackets-171-1"></a>
 
-## Brackets 
+### Brackets
  
 There are two different brackets in Champion’s Meeting, the Grade League and the Open 
 League. In the Grade League (right, red button), you can use any uma. In the Open League 
@@ -257,7 +257,7 @@ choice, as long as you follow the recommendations here.
 <!-- source: pages 172; headings: Tips for Open League (A+)   -->
 <a id="tips-for-open-league-a-172-1"></a>
 
-### Tips for Open League (A+)  
+#### Tips for Open League (A+)
 ● During round 1, you will need to win 5 races in the paid entry to break even on the jewels 
 you spent to race. 
 ● The max score an A+ uma can be is 14,499 before becoming S rank. 
@@ -288,7 +288,7 @@ upgrade is worth it. They follow a general pattern but there are exceptions.
 <!-- source: pages 173; headings: Rounds  -->
 <a id="rounds-173-1"></a>
 
-## Rounds 
+### Rounds
  
 The first two rounds last for two days each, and you can enter up to 4 times per day, with each 
 entry being 5 races. So, in each of the first two rounds, you have 8 opportunities to get a good 
@@ -302,19 +302,17 @@ your opponents will be. After that, you can see the results.
 <!-- source: pages 173; headings: Uma Win Rate Stats  -->
 <a id="uma-win-rate-stats-173-1"></a>
 
-## Uma Win Rate Stats 
+### Uma Win Rate Stats
 After you’ve done a set of races, you’ll be able to see all your umas’ win rate stats. You can also 
 see these before a race by clicking on the booklet icon in the top left.
 
-<!-- source: pages 173; headings:   -->
-<a id="source-heading-173-1"></a>
 
 
 
 <!-- source: pages 175; headings: Popularity  -->
 <a id="popularity-175-1"></a>
 
-## Popularity 
+### Popularity
 This is the game’s way of evaluating an uma’s strength, although not entirely indicative, and is 
 analogous to race betting odds. The basic explanation is that larger relative differences in stats 
 make you more popular, so the more the better if you want a high popularity. The information in 
@@ -378,7 +376,7 @@ Graph of the function of popularity values.
 <!-- source: pages 176; headings: Manipulating Popularity  -->
 <a id="manipulating-popularity-176-1"></a>
 
-### Manipulating Popularity 
+#### Manipulating Popularity
 The important concepts to understand are averages and deviation. For a high popularity you 
 want stats that are above average, and below for lower popularity. The average stat line of an 
 uma is relative to a single race but you should think about the stats that people want, how much 
@@ -424,7 +422,7 @@ less, the relative differences could heavily swing in your favour e.g. the stat 
 <!-- source: pages 177; headings: Analysing Tracks  -->
 <a id="analysing-tracks-177-1"></a>
 
-## Analysing Tracks 
+### Analysing Tracks
 Being able to determine what umas and skills will be good on a track is important. To do that, we 
 can use the Skill Visualizer. As an example, let’s look at the Takamatsunomiya Kinen. 
  
@@ -459,7 +457,7 @@ inconsistent.
 <!-- source: pages 179; headings: G1 Track Spurt Starts  -->
 <a id="g1-track-spurt-starts-179-1"></a>
 
-### G1 Track Spurt Starts 
+#### G1 Track Spurt Starts
 This shows where the spurt starts on each G1, which is what Champion’s Meeting tracks are 
 usually taken from. “Late Final Corner” means it’s too far into the final corner for a final corner 
 acceleration skill like Maruzensky’s or Dober’s to work, “Very Late” means even inherited Taiki 
@@ -502,7 +500,7 @@ Corner 76.7%; Final Corner 63.3%, Early 30%, Late 10%, Very Late 23.3%
 <!-- source: pages 180; headings: How to Win  -->
 <a id="how-to-win-180-1"></a>
 
-## How to Win 
+### How to Win
 The biggest factor for winning is acceleration. Acceleration is extremely powerful when it triggers 
 at a good time. For example, a 3s duration gold speed skill on 1600m would give a gain of 
 1.68m. Seiun Sky’s unique skill gives a gain of 10.3m. Thus, the meta revolves around what 
@@ -633,7 +631,7 @@ speed. First Star is also decent on any strategy, but can trigger early in some 
 <!-- source: pages 183; headings: Spurt Speed Carry-over  -->
 <a id="spurt-speed-carry-over-183-1"></a>
 
-### Spurt Speed Carry-over 
+#### Spurt Speed Carry-over
 Speed skills increase your top speed. When the last spurt starts, if you have a speed skill active, 
 you’ll have a slight headstart on your acceleration. It’s like you accelerated that 0.15m/s early. 
 Even if the speed skill ends 0.1s later, since they only affect your top speed, it won’t lower your 
@@ -712,7 +710,7 @@ Total = 211.43m, difference = 3.97m
 <!-- source: pages 185; headings: Recovery Consistency  -->
 <a id="recovery-consistency-185-1"></a>
 
-### Recovery Consistency 
+#### Recovery Consistency
 The Champion’s Meeting recommendations will list required stamina based on the number of 
 recoveries, but it assumes those recoveries activate. Here’s the chance of that happening based 
 on your Wisdom stat and how many recoveries you have. 
@@ -791,7 +789,7 @@ on your Wisdom stat and how many recoveries you have.
 <!-- source: pages 186; headings: Making a Team  -->
 <a id="making-a-team-186-1"></a>
 
-### Making a Team 
+#### Making a Team
 In general, you don’t have to worry too much about synergy between your team. As long as they 
 don’t actively work against each other, you can simply add the strongest umas you have. 
  
@@ -811,7 +809,7 @@ Stamina. Stack up on mid-leg skills to try to take and keep the lead.
 <!-- source: pages 186; headings: Unusual Strategies  -->
 <a id="unusual-strategies-186-1"></a>
 
-### Unusual Strategies 
+#### Unusual Strategies
 Urara + McQueen 
 This strategy has fallen out of favour for a while but remains as an example of manipulating the 
 game’s mechanics. 
@@ -856,7 +854,7 @@ between either, Aoharu Int is the better option but only if you can afford it.
 <!-- source: pages 188; headings: League of Heroes  -->
 <a id="league-of-heroes-188-1"></a>
 
-## League of Heroes 
+### League of Heroes
 League of Heroes is another monthly PvP event like Champion’s Meeting. Overall, the way you 
 build for it is extremely similar, so the rest of the advice in this section applies. However, you get 
 points for each uma’s placement, so umas like debuffers or sacrificial Uraras that don’t place 
@@ -905,7 +903,7 @@ advantage of different items is surely not worth it.
 <!-- source: pages 189; headings: Monthly Match  -->
 <a id="monthly-match-189-1"></a>
 
-## Monthly Match 
+### Monthly Match
  
 Monthly Match has yet to be rerun since its initial introduction. 
  
@@ -945,7 +943,7 @@ limited to the list of cards in the support exchange shop, with a daily maximum 
 <!-- source: pages 190; headings: Current Recommendations  -->
 <a id="current-recommendations-190-1"></a>
 
-## Current Recommendations 
+### Current Recommendations
 Kyoto (京都) - 2000m (中距離) - Right turn (右回り) - Autumn (秋) - Sunny (晴) - Good ground 
 (良) 
 Stamina requirement: 1100, higher with more HP consumption skills. 
@@ -1021,7 +1019,7 @@ Umas:
 <!-- source: pages 192; headings: CM Skill Rankings  -->
 <a id="cm-skill-rankings-192-1"></a>
 
-## CM Skill Rankings 
+### CM Skill Rankings
 For distance skills, they will be marked with RLBC, for Runner Leader Betweener Chaser, to 
 show which can make ideal use of the skill. If they’re in parentheses, it will be considered Okay. 
 So, (R)LB would mean it’s Okay for Runners, Good for Leaders/Betweeners, and Bad for 
@@ -1029,7 +1027,7 @@ Chasers. You can compare the SP efficiency in this spreadsheet.
 <!-- source: pages 192; headings: Generic Orange Skills  -->
 <a id="generic-orange-skills-192-1"></a>
 
-### Generic Orange Skills 
+#### Generic Orange Skills
 Consistent and Good 
 Slipstream - スリップストリーム 
 Hold Your Tail High - 尻尾上がり 
@@ -1070,13 +1068,13 @@ Focus - 集中力 * Can be used for Groundwork, or for skills that require no la
 <!-- source: pages 193; headings: Generic Red Skills  -->
 <a id="generic-red-skills-193-1"></a>
 
-### Generic Red Skills 
+#### Generic Red Skills
 The ones with “Faltering” in the name are the only ones you should use outside of very long 
 tracks. The stamina debuffs won’t hurt, ones with “Frantic” help your opponents. 
 <!-- source: pages 193; headings: Runner Skills  -->
 <a id="runner-skills-193-1"></a>
 
-### Runner Skills 
+#### Runner Skills
 Consistent and Good 
 Runner’s Tricks - 逃げのコツ○ 
 Runner’s Corner - 逃げコーナー○ 
@@ -1098,7 +1096,7 @@ Sixth Sense - シックスセンス
 <!-- source: pages 193; headings: Leader Skills  -->
 <a id="leader-skills-193-1"></a>
 
-### Leader Skills 
+#### Leader Skills
 Consistent and Good 
 Leader’s Corner - 先行コーナー○ 
 Leader’s Straights - 先行直線○ 
@@ -1122,7 +1120,7 @@ Derangement - かく乱  / Glamorous Perturbation - 幻惑のかく乱
 <!-- source: pages 194; headings: Betweener Skills  -->
 <a id="betweener-skills-194-1"></a>
 
-### Betweener Skills 
+#### Betweener Skills
 Consistent and Good 
 Betweener’s Corner - 差しコーナー○ 
 Betweener’s Straights - 差し直線○ 
@@ -1147,7 +1145,7 @@ Reading Comprehension - 読解力 / Seeing the Big Picture - 大局観
 <!-- source: pages 194; headings: Chaser Skills  -->
 <a id="chaser-skills-194-1"></a>
 
-### Chaser Skills 
+#### Chaser Skills
 Consistent and Good 
 Chaser’s Straights - 追込直線○ 
 Chaser’s Corner - 追込コーナー○ 
@@ -1168,7 +1166,7 @@ See Right Through - お見通し / Good Visibility! All Clear! - 視界良好！
 <!-- source: pages 195; headings: Dirt Skills  -->
 <a id="dirt-skills-195-1"></a>
 
-### Dirt Skills 
+#### Dirt Skills
 Consistent and Good 
 Recommendation - レコメンド / Trending Charts! - チャート急上昇！ 
  
@@ -1178,7 +1176,7 @@ Front Row Aim - 前列狙い / Aim For The Front Row! - 狙うは最前列！
 <!-- source: pages 195; headings: Short Skills  -->
 <a id="short-skills-195-1"></a>
 
-### Short Skills 
+#### Short Skills
 Consistent and Good 
 Short Distance Straights - 短距離直線○ 
 Short Distance Corners - 短距離コーナー○ 
@@ -1201,7 +1199,7 @@ No Running Allowed - 抜け駆け禁止 / Escape Prohibition - 逃亡禁止令
 <!-- source: pages 195; headings: Mile Skills  -->
 <a id="mile-skills-195-1"></a>
 
-### Mile Skills 
+#### Mile Skills
 Consistent and Good 
 Mile Straights - マイル直線○ 
 Mile Corners - マイルコーナー○ 
@@ -1222,7 +1220,7 @@ Acceleration - アクセラレーション / Accel Full Throttle! - アクセル
 <!-- source: pages 196; headings: Medium Skills  -->
 <a id="medium-skills-196-1"></a>
 
-### Medium Skills 
+#### Medium Skills
 Consistent and Good 
 Medium Distance Straights - 中距離直線○ 
 Medium Distance Corners - 中距離コーナー○ 
@@ -1244,13 +1242,11 @@ Gentle Whisper - ささやき / Charming Whisper - 魅惑のささやき
 Stand Your Ground - 食い下がり / To Victory! - 勝利への執念 
 Hawkeye - ホークアイ / Clairvoyance - 千里眼
 
-<!-- source: pages 196; headings:   -->
-<a id="source-heading-196-1"></a>
 
 <!-- source: pages 197; headings: Long Skills  -->
 <a id="long-skills-197-1"></a>
 
-### Long Skills 
+#### Long Skills
 Consistent and Good 
 Long Distance Straights - 長距離直線○ / Flash of Wind - 烈風一閃 
 Long Distance Corners - 長距離コーナー○ 
@@ -1266,10 +1262,8 @@ Backup Belly - 別腹タンク / Fight or Flight - 火事場のバ鹿力
 Keep the Lead - リードキープ / Vanguard’s Wisdom - 先陣の心得 
 Smoke Screen - 目くらまし / Conjurer - 奇術師
 
-<!-- source: pages 197; headings:   -->
-<a id="source-heading-197-1"></a>
 
-## Source links
+### Source links
 
 - <https://gametora.com/umamusume/team-stadium-pvp-scoring>
 

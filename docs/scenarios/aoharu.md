@@ -54,8 +54,6 @@ The energy cost of training is increased by `(Number of Explosions) * 6 + (Numbe
 
 Winning an Aoharu race gives all your teammates +50 all stats. Losing or drawing gives them +10 all stats.
 
-<!-- source: pages 108; headings:   -->
-<a id="source-heading-108-1"></a>
 
 <!-- source: pages 109; headings: Recorded Example Runs  -->
 <a id="recorded-example-runs-109-1"></a>

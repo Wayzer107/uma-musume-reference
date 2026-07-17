@@ -17,9 +17,26 @@ def test_reviews_and_breeding_are_separate_in_navigation_order() -> None:
 
     reviews = (ROOT / "docs" / "reviews" / "index.md").read_text(encoding="utf-8")
     breeding = (ROOT / "docs" / "breeding" / "index.md").read_text(encoding="utf-8")
-    assert "# 1* Umas" in reviews
-    assert "# Beginning Breeding Strategy" in breeding
+    assert "## 1* Umas" in reviews
+    assert "## Beginning Breeding Strategy" in breeding
     assert "Beginning Breeding Strategy" not in reviews
+
+
+def test_consolidated_destinations_have_one_page_h1_and_nested_source_sections() -> None:
+    entries = yaml.safe_load((ROOT / "data" / "source-map.yml").read_text(encoding="utf-8"))
+    for relative_path in {entry["destination"] for entry in entries}:
+        text = (ROOT / "docs" / relative_path).read_text(encoding="utf-8")
+        assert len(re.findall(r"^# ", text, re.MULTILINE)) == 1, relative_path
+
+    expected_sections = {
+        "reviews/index.md": "## Uma Musume Reviews",
+        "breeding/index.md": "## Beginning Breeding Strategy",
+        "competitive/index.md": "## PvP - Stadium",
+        "mechanics/index.md": "## Skills",
+    }
+    for relative_path, expected_section in expected_sections.items():
+        text = (ROOT / "docs" / relative_path).read_text(encoding="utf-8")
+        assert expected_section in text
 
 
 def test_task_five_sections_are_not_duplicated_and_have_required_anchors() -> None:
@@ -133,6 +150,21 @@ def test_layout_footer_is_configured_for_every_rendered_page() -> None:
     assert ".site-attribution-footer" in css
 
 
+def test_training_formula_links_and_tables_are_mobile_safe() -> None:
+    training = (ROOT / "docs" / "training" / "index.md").read_text(encoding="utf-8")
+    css = (ROOT / "docs" / "_static" / "custom.css").read_text(encoding="utf-8")
+    formula_urls = re.findall(r"https://www\.wolframalpha\.com/input/\?i=\S+", training)
+
+    assert formula_urls
+    assert all(f"<{url.strip('<>')}>" in training for url in formula_urls)
+    table_rule = re.search(r"table\s*\{(?P<body>.*?)\}", css, re.DOTALL)
+    assert table_rule
+    declarations = table_rule.group("body")
+    assert re.search(r"\bwidth:\s*100%\s*;", declarations)
+    assert re.search(r"\bbox-sizing:\s*border-box\s*;", declarations)
+    assert re.search(r"\boverflow-x:\s*auto\s*;", declarations)
+
+
 def test_strict_audit_is_complete_and_preserves_each_source_url() -> None:
     inventory_path = ROOT / "data" / "source-inventory.json"
     assert audit(inventory_path, ROOT / "data" / "source-map.yml", ROOT / "docs") == []
@@ -151,6 +183,16 @@ def test_all_local_images_and_internal_fragments_resolve() -> None:
 
     for document in documents:
         content = document.read_text(encoding="utf-8")
+        for match in re.finditer(
+            r"^```\{image\}\s+(\S+)\s*$\n(?P<options>(?:(?::[^\n]*\n)|(?:\s*\n))*)```",
+            content,
+            re.MULTILINE,
+        ):
+            target = match.group(1)
+            options = match.group("options")
+            alt = re.search(r"^:alt:\s*(.+?)\s*$", options, re.MULTILINE)
+            assert alt and alt.group(1).strip(), f"missing image alt text for {target} in {document}"
+            assert (document.parent / target).resolve().is_file(), f"missing local image {target} in {document}"
         for target in re.findall(r"!?\[[^]]*\]\(([^)]+)\)", content):
             target = target.strip("<>").split(maxsplit=1)[0]
             if "://" in target or target.startswith("mailto:"):
@@ -186,7 +228,8 @@ def test_pages_workflow_builds_and_deploys_the_verified_static_site() -> None:
     assert "python -m pytest -q" in commands
     assert "python -m scripts.audit_migration --inventory data/source-inventory.json --map data/source-map.yml --docs docs" in commands
     assert "python -m sphinx -W --keep-going -b html docs docs/_build/html" in commands
-    assert "touch docs/_build/html/.nojekyll" in commands
+    assert "python -m scripts.prepare_pages docs/_build/html" in commands
+    assert "touch " not in commands
     assert any(step.get("with", {}).get("path") == "docs/_build/html" for step in build_steps)
 
     deploy = workflow["jobs"]["deploy"]

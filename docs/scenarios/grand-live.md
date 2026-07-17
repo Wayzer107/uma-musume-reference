@@ -160,6 +160,3 @@ For a more fine-tuned control over it, there’s [this spreadsheet you can make 
 ```{image} ../_static/images/scenarios/grand-live-song-pattern.png
 :alt: Ideal Grand Live song pattern
 ```
-
-<!-- source: pages 102; headings:   -->
-<a id="source-heading-102-1"></a>
