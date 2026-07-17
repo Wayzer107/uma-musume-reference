@@ -65,3 +65,27 @@ def test_task_six_mappings_are_complete_unique_and_reference_existing_local_imag
             if "://" not in target and not target.startswith("#"):
                 asset = target.split("#", 1)[0]
                 assert (ROOT / "docs" / destination).parent.joinpath(asset).resolve().is_file()
+
+
+def test_task_six_review_corrections_preserve_link_lists_chart_and_emote_asset() -> None:
+    support_cards = (ROOT / "docs" / "support-cards" / "index.md").read_text(encoding="utf-8")
+    training = (ROOT / "docs" / "training" / "index.md").read_text(encoding="utf-8")
+    community = (ROOT / "docs" / "community" / "index.md").read_text(encoding="utf-8")
+
+    for url in [
+        "https://pbs.twimg.com/media/Fu4DJgeaYAIVuWH?format=jpg&name=large",
+        "https://media.discordapp.net/attachments/814322761253912587/1101883073211142278/image.png?width=450&height=426",
+        "https://gametora.com/umamusume/supports/20012-agnes-tachyon",
+        "https://gametora.com/umamusume/supports/30017-smart-falcon",
+        "https://gametora.com/umamusume/supports/30121-mihono-bourbon",
+        "https://gametora.com/umamusume/supports/30076-silence-suzuka",
+        "https://gametora.com/umamusume/supports",
+        "https://www.youtube.com/watch?v=GUpJqL3qItU",
+        "https://www.youtube.com/watch?v=iavtVTpUmxk",
+    ]:
+        assert url in support_cards
+
+    assert training.count("https://www.youtube.com/watch?v=") >= 11
+    assert "| Runner | Leader | Betweener | Chaser |" in training
+    assert "![Japanese in-game emote translation reference]" in community
+    assert (ROOT / "docs" / "_static" / "images" / "community" / "emote-translations.png").is_file()

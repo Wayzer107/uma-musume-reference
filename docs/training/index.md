@@ -99,6 +99,20 @@ Build support bond first, then take rainbows; when none appear, Wisdom and selec
 
 Choose race energy rewards to avoid zero energy during a streak. Buy unwanted-but-acceptable hints to prune pools, manage SSR chain competition, take extra training chiefly for energy, and use drag navigation and early inheritance resets to save time.
 
+### Recorded Example Runs
+
+- URA: Short King Halo — https://www.youtube.com/watch?v=3KlScA9VsKM
+- URA: Mile Daiwa Scarlet — https://www.youtube.com/watch?v=gWczkf2ed-Y
+- URA: Mid Winning Ticket — https://www.youtube.com/watch?v=V9xWHQRqR10
+- URA: Long Matikanefukukitaru — https://www.youtube.com/watch?v=7bjyGVpigOI
+- Aoharu: Pisces Cup F2P Fukukitaru — https://www.youtube.com/watch?v=HcuTrcAoBoE
+- MANT: A+ Vodka with only Kitasan Black — https://www.youtube.com/watch?v=tovU9WY7rpc
+- MANT: Pisces Cup Mejiro Dober — https://www.youtube.com/watch?v=IoqPmj1Inw8
+- MANT: Pisces Cup Kitasan Black — https://www.youtube.com/watch?v=pGoStmOkGls
+- MANT: Aquarius Cup Ug1 Mejiro Dober — https://www.youtube.com/watch?v=tJBuy6IgGrg
+- Grand Live: Virgo Cup Ug8 Mejiro Dober — https://www.youtube.com/watch?v=rXzFF2zlUDU
+- Grand Live: Full scenario-link rares, 18 songs — https://www.youtube.com/watch?v=AyGHRXQgVp8
+
 ## Stats
 <a id="stats-110-1"></a>
 
@@ -125,6 +139,19 @@ Use https://stacalc.hf-uma.net for a track, build, recovery, and debuff-specific
 <a id="required-stamina-chart-115-1"></a>
 
 The source chart assumes 1400 Speed, 1000 Power, 500 Guts, 1000 Wisdom, neutral mood, and good track. Required Stamina rises by distance and front strategy; additional gold recoveries lower the target but multiply activation failure risk.
+
+| Required Stamina | Runner | Leader | Betweener | Chaser |
+| --- | ---: | ---: | ---: | ---: |
+| Short — 1400m | 570 | 540 | 500 | 510 |
+| Mile — 1800m | 800 | 770 | 720 | 740 |
+| Mile — 1800m + 1 Gold | 640 | 600 | 560 | 580 |
+| Mid — 2400m + 1 Gold | 910 | 930 | 870 | 900 |
+| Mid — 2400m + 2 Gold | 710 | 720 | 680 | 700 |
+| Long — 2600m + 1 Gold | 1130 | 1110 | 1030 | 1060 |
+| Long — 2600m + 2 Gold | 900 | 870 | 820 | 850 |
+| Long — 3200m + 2 Gold | 1080 | 1060 | 990 | 1020 |
+| Long — 3200m + 3 Gold | 830 | 800 | 750 | 780 |
+| Long — 3600m + 3 Gold | 940 | 920 | 880 | 910 |
 
 ## Aptitudes
 <a id="aptitudes-116-1"></a>

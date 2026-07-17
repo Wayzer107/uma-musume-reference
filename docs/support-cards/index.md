@@ -13,7 +13,36 @@
 ## Support Card Builds
 <a id="support-card-builds-67-1"></a>
 
-Decks depend chiefly on distance and strategy, while card hints matter less than training sources. Meet Stamina first; gold recovery can lower the target by roughly 200 at a consistency cost. Scenario-specific build guides are linked from the scenario section.
+Decks depend chiefly on distance and strategy, while card hints matter less than training sources. A split icon in the source means either card type is acceptable. Meet Stamina first; a usable gold recovery can lower the target by roughly 200 at a consistency cost.
+
+### Project L’Arc
+
+Mei is effectively mandatory: her SSR’s unique lets her appear in two trainings, and 1LB adds Skill Point Bonus (0LB still works). If she cannot be borrowed, replace her with Wisdom or another Friend card, accepting a weaker result.
+
+| Distance | Stat goal (Speed/Stamina/Power/Guts/Wisdom) | Inheritance and deck note |
+| --- | --- | --- |
+| Short | 1400/500/1200/1200/1000 | Inherit Stamina, then Power or card-dependent needs. |
+| Mile | 1400/700/1100/1200/1000 | Inherit Stamina, then Power or card-dependent needs. |
+| Mid | 1400/1000/1000/1200/1000 | Inherit Stamina, then Power or card-dependent needs. |
+| 3000m+ | 1400/1200/1000/900/1000 | Use two Stamina cards and inherit Guts/Power. |
+
+### Grandmasters and Grand Live
+
+Grandmasters is flexible: a standard shape is 2 Speed, 2 Wisdom, Goddesses, and one flexible card; newer accounts can use 3 Speed/3 Wisdom and substitute Goddesses as cards permit. Inherit the stat not covered by the deck. Example targets are Short 2S/2W/1Guts/Goddesses; Mile the same with Stamina inheritance; Mid 2S/2W/1Power/Goddesses; Long 2S/2W/1Stamina/Goddesses. The broad target is 1500/X/1200/600–900/1200.
+
+Grand Live heavily rewards scenario links: Agnes Tachyon, Smart Falcon, Mihono Bourbon, and Silence Suzuka. If Wisdom Tachyon is the best Wisdom option, use her and borrow Kitasan. For Short/Mile, use two Speed only with strong Speed cards and a 20% Speed bonus; otherwise use three Speed, inherit Guts for Short and Stamina for Mile (1600/500–700/1000/600–800/1200). Mid/short-long uses inherited Stamina plus a gold recovery to omit Stamina cards; Long uses one Wisdom with inherited Wisdom or one Stamina with inherited Stamina (1600/1000/1000/700/1000).
+
+Source visual build references: https://pbs.twimg.com/media/Fu4DJgeaYAIVuWH?format=jpg&name=large https://media.discordapp.net/attachments/814322761253912587/1101883073211142278/image.png?width=450&height=426
+
+Scenario-link card references: https://gametora.com/umamusume/supports/20012-agnes-tachyon https://gametora.com/umamusume/supports/30017-smart-falcon https://gametora.com/umamusume/supports/30121-mihono-bourbon https://gametora.com/umamusume/supports/30076-silence-suzuka https://gametora.com/umamusume/supports/30028-kitasan-black
+
+### Aoharu and Make A New Track
+
+Aoharu is mainly for parents or Stadium. Its 1800 Wisdom cap favours 4–5 Wisdom cards plus the inherited stat; 5 Wisdom with Riko and Power inheritance can reach 1100/600/1100/600/1100, while Stadium can inherit Wisdom to 1900.
+
+MANT values Race Bonus: aim for 40–50% where possible. For Short/Mile/Dirt, starter 4 Speed/2 Power targets 1200/500–700/1200/300/400; after MLB Wisdom SRs, use 1–2 Speed and reach 1200 Wisdom. A Guts build needs cards such as Sirius, Admire Vega, and Urara (1200/400/1000/1000/1000). Mid/Long starter and MLB-SR variants target 1200/required Stamina/800/400/400 or 1200/required Stamina/800/400/1000; a second Power build targets 1200/required Stamina/1200/400/1000, while Guts reaches 1200/600/1000/1000/1000.
+
+The MANT race-bonus build races 40–50 times with 60–70% Race Bonus. Bring at least two 15% cards (for example Admire Vega SR or Nishino Flower SR), borrow Ikuno Dictus or Nice Nature, and fill Stamina/Wisdom flexibly. Card lookup and source demonstrations: https://gametora.com/umamusume/supports https://www.youtube.com/watch?v=GUpJqL3qItU https://www.youtube.com/watch?v=iavtVTpUmxk
 
 ## Debuff Builds
 <a id="debuff-builds-72-1"></a>

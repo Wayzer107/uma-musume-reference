@@ -28,7 +28,9 @@ Rank depends on monthly fan gain. You must be in a circle for two weeks to recei
 ### Emote Translations
 <a id="emote-translations-199-1"></a>
 
-The source page is an image reference for in-game emotes.
+![Japanese in-game emote translation reference](../_static/images/community/emote-translations.png)
+
+The source image is a visual translation reference for the game’s Japanese emotes.
 
 ## In-Game Events
 <a id="in-game-events-200-1"></a>
