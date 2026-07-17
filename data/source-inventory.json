@@ -1,0 +1,1476 @@
+{
+  "source_pdf": "Uma Musume Reference.pdf",
+  "start_page": 42,
+  "end_page": 237,
+  "headings": [
+    {
+      "title": "Gacha ",
+      "page": 42,
+      "level": 1
+    },
+    {
+      "title": "Training Pass ",
+      "page": 43,
+      "level": 1
+    },
+    {
+      "title": "Training Umas ",
+      "page": 44,
+      "level": 1
+    },
+    {
+      "title": "Inheritance ",
+      "page": 45,
+      "level": 1
+    },
+    {
+      "title": "Calculating compatibility ",
+      "page": 48,
+      "level": 2
+    },
+    {
+      "title": "3 Star Blue Factor Chance ",
+      "page": 50,
+      "level": 2
+    },
+    {
+      "title": "Raising Aptitude ",
+      "page": 50,
+      "level": 2
+    },
+    {
+      "title": "Chance of Inheriting Factors ",
+      "page": 50,
+      "level": 2
+    },
+    {
+      "title": "Chance of Getting White Factors ",
+      "page": 51,
+      "level": 2
+    },
+    {
+      "title": " ",
+      "page": 51,
+      "level": 1
+    },
+    {
+      "title": "Finding Friends ",
+      "page": 52,
+      "level": 1
+    },
+    {
+      "title": "Uma Musume DB ",
+      "page": 52,
+      "level": 2
+    },
+    {
+      "title": "GameWith ",
+      "page": 52,
+      "level": 2
+    },
+    {
+      "title": "DjeetaSearch ",
+      "page": 53,
+      "level": 2
+    },
+    {
+      "title": "Friends to Look For ",
+      "page": 53,
+      "level": 2
+    },
+    {
+      "title": "Adding Friends ",
+      "page": 55,
+      "level": 2
+    },
+    {
+      "title": "Support Card Restrictions ",
+      "page": 56,
+      "level": 1
+    },
+    {
+      "title": "Currencies ",
+      "page": 57,
+      "level": 1
+    },
+    {
+      "title": "Jewels (Carrots) ",
+      "page": 57,
+      "level": 2
+    },
+    {
+      "title": "Friend Points ",
+      "page": 58,
+      "level": 2
+    },
+    {
+      "title": "Trainer Medals ",
+      "page": 58,
+      "level": 2
+    },
+    {
+      "title": "Clovers ",
+      "page": 59,
+      "level": 2
+    },
+    {
+      "title": "Horseshoes ",
+      "page": 59,
+      "level": 2
+    },
+    {
+      "title": "Statues ",
+      "page": 59,
+      "level": 2
+    },
+    {
+      "title": "Support Card Tickets ",
+      "page": 60,
+      "level": 2
+    },
+    {
+      "title": "Shoes, Banners, and Dream Glitter ",
+      "page": 61,
+      "level": 2
+    },
+    {
+      "title": "Hint Books ",
+      "page": 62,
+      "level": 2
+    },
+    {
+      "title": "Limit Break Crystals ",
+      "page": 63,
+      "level": 2
+    },
+    {
+      "title": " ",
+      "page": 63,
+      "level": 1
+    },
+    {
+      "title": "Support Card Tier Lists (Outdated) ",
+      "page": 64,
+      "level": 1
+    },
+    {
+      "title": "Customizing the Tier Lists ",
+      "page": 64,
+      "level": 2
+    },
+    {
+      "title": " ",
+      "page": 65,
+      "level": 3
+    },
+    {
+      "title": "Technical Information ",
+      "page": 66,
+      "level": 3
+    },
+    {
+      "title": "Support Card Builds ",
+      "page": 67,
+      "level": 1
+    },
+    {
+      "title": "Project L’Arc ",
+      "page": 67,
+      "level": 2
+    },
+    {
+      "title": "Grandmasters ",
+      "page": 68,
+      "level": 2
+    },
+    {
+      "title": "Grand Live ",
+      "page": 68,
+      "level": 2
+    },
+    {
+      "title": "Aoharu ",
+      "page": 69,
+      "level": 2
+    },
+    {
+      "title": "Make A New Track ",
+      "page": 70,
+      "level": 2
+    },
+    {
+      "title": "Debuff Builds ",
+      "page": 72,
+      "level": 2
+    },
+    {
+      "title": "Consistency vs Perfection ",
+      "page": 73,
+      "level": 2
+    },
+    {
+      "title": "Group Cards ",
+      "page": 74,
+      "level": 1
+    },
+    {
+      "title": "Telling Time ",
+      "page": 75,
+      "level": 1
+    },
+    {
+      "title": "Fan Goals ",
+      "page": 76,
+      "level": 1
+    },
+    {
+      "title": " ",
+      "page": 76,
+      "level": 1
+    },
+    {
+      "title": "Optional Races ",
+      "page": 77,
+      "level": 1
+    },
+    {
+      "title": "Training Events ",
+      "page": 78,
+      "level": 1
+    },
+    {
+      "title": "Crane Game ",
+      "page": 78,
+      "level": 2
+    },
+    {
+      "title": "Acupuncturist Anshinzawa ",
+      "page": 79,
+      "level": 2
+    },
+    {
+      "title": "New Years ",
+      "page": 80,
+      "level": 2
+    },
+    {
+      "title": "Lottery ",
+      "page": 81,
+      "level": 2
+    },
+    {
+      "title": "Summer ",
+      "page": 82,
+      "level": 2
+    },
+    {
+      "title": "Fan Checkpoints (and Unique Skill Levels) ",
+      "page": 83,
+      "level": 2
+    },
+    {
+      "title": "Conditions ",
+      "page": 84,
+      "level": 1
+    },
+    {
+      "title": "Positive ",
+      "page": 84,
+      "level": 2
+    },
+    {
+      "title": "Negative ",
+      "page": 84,
+      "level": 2
+    },
+    {
+      "title": "Basic Training Strategy ",
+      "page": 86,
+      "level": 1
+    },
+    {
+      "title": "Advanced Training Strategy (URA) ",
+      "page": 87,
+      "level": 1
+    },
+    {
+      "title": "Advanced Training Strategy (Aoharu) ",
+      "page": 89,
+      "level": 1
+    },
+    {
+      "title": "Advanced Training Strategy (MANT) ",
+      "page": 90,
+      "level": 1
+    },
+    {
+      "title": "Schedules ",
+      "page": 91,
+      "level": 2
+    },
+    {
+      "title": "Racing vs Training ",
+      "page": 93,
+      "level": 3
+    },
+    {
+      "title": "Item Values ",
+      "page": 96,
+      "level": 2
+    },
+    {
+      "title": "Advanced Training Strategy (Grand Live) ",
+      "page": 98,
+      "level": 1
+    },
+    {
+      "title": "Tokens ",
+      "page": 98,
+      "level": 2
+    },
+    {
+      "title": "Lessons and Songs ",
+      "page": 99,
+      "level": 2
+    },
+    {
+      "title": "Song Unlocks & Tier List ",
+      "page": 100,
+      "level": 2
+    },
+    {
+      "title": "Ideal Song Pattern ",
+      "page": 102,
+      "level": 2
+    },
+    {
+      "title": " ",
+      "page": 102,
+      "level": 1
+    },
+    {
+      "title": "Advanced Training Strategy (Grandmasters) ",
+      "page": 103,
+      "level": 1
+    },
+    {
+      "title": "Advanced Training Strategy (L’Arc) ",
+      "page": 105,
+      "level": 1
+    },
+    {
+      "title": "Advanced Training Strategy (U.A.F.) ",
+      "page": 105,
+      "level": 1
+    },
+    {
+      "title": "Advanced Training Strategy (GFF) ",
+      "page": 105,
+      "level": 1
+    },
+    {
+      "title": "Advanced Training Strategy (TTL) ",
+      "page": 105,
+      "level": 1
+    },
+    {
+      "title": "Advanced Training Strategy (DYI) ",
+      "page": 105,
+      "level": 1
+    },
+    {
+      "title": "Run! Mecha Umamusume",
+      "page": 105,
+      "level": 1,
+      "outline_missing": true
+    },
+    {
+      "title": "Micro-optimizations ",
+      "page": 106,
+      "level": 1
+    },
+    {
+      "title": "Detailed Scenario Info ",
+      "page": 108,
+      "level": 1
+    },
+    {
+      "title": "Aoharu Scenario ",
+      "page": 108,
+      "level": 2
+    },
+    {
+      "title": " ",
+      "page": 108,
+      "level": 1
+    },
+    {
+      "title": "Recorded Example Runs ",
+      "page": 109,
+      "level": 1
+    },
+    {
+      "title": "Stats ",
+      "page": 110,
+      "level": 1
+    },
+    {
+      "title": " ",
+      "page": 112,
+      "level": 2
+    },
+    {
+      "title": "Stamina vs Guts ",
+      "page": 113,
+      "level": 2
+    },
+    {
+      "title": "HP ",
+      "page": 113,
+      "level": 2
+    },
+    {
+      "title": "Stamina Calculator ",
+      "page": 114,
+      "level": 2
+    },
+    {
+      "title": "Required Stamina Chart ",
+      "page": 115,
+      "level": 2
+    },
+    {
+      "title": "Aptitudes ",
+      "page": 116,
+      "level": 1
+    },
+    {
+      "title": "Percentages of Events ",
+      "page": 117,
+      "level": 1
+    },
+    {
+      "title": "Resting/お休み ",
+      "page": 117,
+      "level": 2
+    },
+    {
+      "title": "Dating/お出かけ ",
+      "page": 117,
+      "level": 2
+    },
+    {
+      "title": "Sharp/切れ者 ",
+      "page": 117,
+      "level": 2
+    },
+    {
+      "title": "Overweight/太り気味 ",
+      "page": 117,
+      "level": 2
+    },
+    {
+      "title": "Lazy/なまけ癖 ",
+      "page": 117,
+      "level": 2
+    },
+    {
+      "title": "Migraine/片頭痛 ",
+      "page": 117,
+      "level": 2
+    },
+    {
+      "title": "Insomnia/夜ふかし気味 ",
+      "page": 117,
+      "level": 2
+    },
+    {
+      "title": "Extra Training/追加の自主トレ ",
+      "page": 118,
+      "level": 2
+    },
+    {
+      "title": "Failed trainings that consume energy ",
+      "page": 118,
+      "level": 2
+    },
+    {
+      "title": "Friend Cards ",
+      "page": 118,
+      "level": 2
+    },
+    {
+      "title": "Uma Ranks and Score ",
+      "page": 119,
+      "level": 1
+    },
+    {
+      "title": "Score Calculation ",
+      "page": 119,
+      "level": 2
+    },
+    {
+      "title": "Points for Ranks ",
+      "page": 121,
+      "level": 2
+    },
+    {
+      "title": "Racing Series / Triple Crowns ",
+      "page": 122,
+      "level": 1
+    },
+    {
+      "title": "Uma Musume Reviews ",
+      "page": 123,
+      "level": 1
+    },
+    {
+      "title": "1* Umas ",
+      "page": 124,
+      "level": 2
+    },
+    {
+      "title": "2* Umas ",
+      "page": 125,
+      "level": 2
+    },
+    {
+      "title": "3* Umas ",
+      "page": 127,
+      "level": 2
+    },
+    {
+      "title": "Most Recent Review (above) ",
+      "page": 159,
+      "level": 2
+    },
+    {
+      "title": " ",
+      "page": 159,
+      "level": 1
+    },
+    {
+      "title": "Beginning Breeding Strategy ",
+      "page": 160,
+      "level": 1
+    },
+    {
+      "title": "Advanced Breeding Strategy ",
+      "page": 161,
+      "level": 1
+    },
+    {
+      "title": "Parents to Try Making ",
+      "page": 163,
+      "level": 2
+    },
+    {
+      "title": "PvP - Stadium ",
+      "page": 164,
+      "level": 1
+    },
+    {
+      "title": "Format ",
+      "page": 164,
+      "level": 2
+    },
+    {
+      "title": "1 and 2 Star Teams ",
+      "page": 165,
+      "level": 2
+    },
+    {
+      "title": "Promotion / Demotion ",
+      "page": 166,
+      "level": 2
+    },
+    {
+      "title": "Items ",
+      "page": 166,
+      "level": 2
+    },
+    {
+      "title": "What Uniques to Inherit ",
+      "page": 167,
+      "level": 2
+    },
+    {
+      "title": "Stadium Race Frequencies ",
+      "page": 168,
+      "level": 2
+    },
+    {
+      "title": "Short ",
+      "page": 168,
+      "level": 3
+    },
+    {
+      "title": "Mile ",
+      "page": 168,
+      "level": 3
+    },
+    {
+      "title": "Mid ",
+      "page": 169,
+      "level": 3
+    },
+    {
+      "title": "Long ",
+      "page": 169,
+      "level": 3
+    },
+    {
+      "title": "Dirt ",
+      "page": 170,
+      "level": 3
+    },
+    {
+      "title": "Other Qualities ",
+      "page": 170,
+      "level": 3
+    },
+    {
+      "title": "PvP - Champion’s Meeting ",
+      "page": 171,
+      "level": 1
+    },
+    {
+      "title": "Brackets ",
+      "page": 171,
+      "level": 2
+    },
+    {
+      "title": "Tips for Open League (A+)  ",
+      "page": 172,
+      "level": 3
+    },
+    {
+      "title": " ",
+      "page": 173,
+      "level": 3
+    },
+    {
+      "title": "Rounds ",
+      "page": 173,
+      "level": 2
+    },
+    {
+      "title": "Uma Win Rate Stats ",
+      "page": 173,
+      "level": 2
+    },
+    {
+      "title": "Popularity ",
+      "page": 175,
+      "level": 2
+    },
+    {
+      "title": "Manipulating Popularity ",
+      "page": 176,
+      "level": 3
+    },
+    {
+      "title": "Analysing Tracks ",
+      "page": 177,
+      "level": 2
+    },
+    {
+      "title": "G1 Track Spurt Starts ",
+      "page": 179,
+      "level": 3
+    },
+    {
+      "title": "How to Win ",
+      "page": 180,
+      "level": 2
+    },
+    {
+      "title": "Spurt Speed Carry-over ",
+      "page": 183,
+      "level": 3
+    },
+    {
+      "title": "Recovery Consistency ",
+      "page": 185,
+      "level": 3
+    },
+    {
+      "title": "Making a Team ",
+      "page": 186,
+      "level": 3
+    },
+    {
+      "title": "Unusual Strategies ",
+      "page": 186,
+      "level": 3
+    },
+    {
+      "title": "League of Heroes ",
+      "page": 188,
+      "level": 2
+    },
+    {
+      "title": "Monthly Match ",
+      "page": 189,
+      "level": 2
+    },
+    {
+      "title": "Current Recommendations ",
+      "page": 190,
+      "level": 2
+    },
+    {
+      "title": "CM Skill Rankings ",
+      "page": 192,
+      "level": 2
+    },
+    {
+      "title": "Generic Orange Skills ",
+      "page": 192,
+      "level": 3
+    },
+    {
+      "title": "Generic Red Skills ",
+      "page": 193,
+      "level": 3
+    },
+    {
+      "title": "Runner Skills ",
+      "page": 193,
+      "level": 3
+    },
+    {
+      "title": "Leader Skills ",
+      "page": 193,
+      "level": 3
+    },
+    {
+      "title": "Betweener Skills ",
+      "page": 194,
+      "level": 3
+    },
+    {
+      "title": "Chaser Skills ",
+      "page": 194,
+      "level": 3
+    },
+    {
+      "title": "Dirt Skills ",
+      "page": 195,
+      "level": 3
+    },
+    {
+      "title": "Short Skills ",
+      "page": 195,
+      "level": 3
+    },
+    {
+      "title": "Mile Skills ",
+      "page": 195,
+      "level": 3
+    },
+    {
+      "title": "Medium Skills ",
+      "page": 196,
+      "level": 3
+    },
+    {
+      "title": " ",
+      "page": 196,
+      "level": 3
+    },
+    {
+      "title": "Long Skills ",
+      "page": 197,
+      "level": 3
+    },
+    {
+      "title": " ",
+      "page": 197,
+      "level": 1
+    },
+    {
+      "title": "Circles ",
+      "page": 198,
+      "level": 1
+    },
+    {
+      "title": "Ranking Rewards ",
+      "page": 198,
+      "level": 2
+    },
+    {
+      "title": "Emote Translations ",
+      "page": 199,
+      "level": 2
+    },
+    {
+      "title": "In-Game Events ",
+      "page": 200,
+      "level": 1
+    },
+    {
+      "title": "Trainer Exchange ",
+      "page": 200,
+      "level": 2
+    },
+    {
+      "title": "Legend Race ",
+      "page": 201,
+      "level": 2
+    },
+    {
+      "title": "Daily Legend Race ",
+      "page": 202,
+      "level": 3
+    },
+    {
+      "title": "Story Events (Roulette) ",
+      "page": 203,
+      "level": 2
+    },
+    {
+      "title": "Show Time ",
+      "page": 205,
+      "level": 2
+    },
+    {
+      "title": "Trainer Skills Test ",
+      "page": 206,
+      "level": 2
+    },
+    {
+      "title": "Racing Carnival ",
+      "page": 207,
+      "level": 2
+    },
+    {
+      "title": "Scouting Event ",
+      "page": 208,
+      "level": 2
+    },
+    {
+      "title": "Uma Musume Strolls ",
+      "page": 209,
+      "level": 2
+    },
+    {
+      "title": "Tachyon’s Inheritance Research ",
+      "page": 210,
+      "level": 2
+    },
+    {
+      "title": "Master’s Challenge ",
+      "page": 211,
+      "level": 2
+    },
+    {
+      "title": "Speedrunning Trainings ",
+      "page": 213,
+      "level": 1
+    },
+    {
+      "title": " ",
+      "page": 213,
+      "level": 1
+    },
+    {
+      "title": "Support Cards In Detail ",
+      "page": 214,
+      "level": 1
+    },
+    {
+      "title": "Stat Stick Passives ",
+      "page": 214,
+      "level": 2
+    },
+    {
+      "title": "Other Passives ",
+      "page": 215,
+      "level": 2
+    },
+    {
+      "title": "Friend Card Passives ",
+      "page": 215,
+      "level": 2
+    },
+    {
+      "title": "Agemasen Rates ",
+      "page": 216,
+      "level": 2
+    },
+    {
+      "title": "Race Bonus Benefits ",
+      "page": 216,
+      "level": 2
+    },
+    {
+      "title": "Calculating Training Stat Gain ",
+      "page": 217,
+      "level": 2
+    },
+    {
+      "title": "Skills ",
+      "page": 218,
+      "level": 1
+    },
+    {
+      "title": "Conditions ",
+      "page": 218,
+      "level": 2
+    },
+    {
+      "title": "Green and Purple Skills ",
+      "page": 219,
+      "level": 2
+    },
+    {
+      "title": "Blue (Recovery) Skills ",
+      "page": 220,
+      "level": 2
+    },
+    {
+      "title": "Gold Recovery Rankings ",
+      "page": 220,
+      "level": 3
+    },
+    {
+      "title": " ",
+      "page": 220,
+      "level": 2
+    },
+    {
+      "title": "Red (Debuff) Skills ",
+      "page": 221,
+      "level": 2
+    },
+    {
+      "title": "Orange Skills ",
+      "page": 221,
+      "level": 2
+    },
+    {
+      "title": "Aoharu Skills ",
+      "page": 222,
+      "level": 2
+    },
+    {
+      "title": "Unique Skills ",
+      "page": 222,
+      "level": 2
+    },
+    {
+      "title": "Calculating Effectiveness of Skills ",
+      "page": 223,
+      "level": 2
+    },
+    {
+      "title": "Speed Skills ",
+      "page": 223,
+      "level": 3
+    },
+    {
+      "title": "Acceleration Skills ",
+      "page": 223,
+      "level": 3
+    },
+    {
+      "title": "Stadium PvP Skill Rankings ",
+      "page": 225,
+      "level": 1
+    },
+    {
+      "title": "Categories ",
+      "page": 225,
+      "level": 2
+    },
+    {
+      "title": "Generic Green Skills ",
+      "page": 225,
+      "level": 2
+    },
+    {
+      "title": "Generic Blue Skills ",
+      "page": 225,
+      "level": 2
+    },
+    {
+      "title": "Generic Orange Skills ",
+      "page": 226,
+      "level": 2
+    },
+    {
+      "title": "Generic Red Skills ",
+      "page": 226,
+      "level": 2
+    },
+    {
+      "title": "Runner Skills ",
+      "page": 227,
+      "level": 2
+    },
+    {
+      "title": "Leader Skills ",
+      "page": 227,
+      "level": 2
+    },
+    {
+      "title": " ",
+      "page": 228,
+      "level": 2
+    },
+    {
+      "title": "Betweener Skills ",
+      "page": 228,
+      "level": 2
+    },
+    {
+      "title": "Chaser Skills ",
+      "page": 228,
+      "level": 2
+    },
+    {
+      "title": "Dirt Skills ",
+      "page": 229,
+      "level": 2
+    },
+    {
+      "title": "Short Skills ",
+      "page": 229,
+      "level": 2
+    },
+    {
+      "title": " ",
+      "page": 230,
+      "level": 2
+    },
+    {
+      "title": "Mile Skills ",
+      "page": 230,
+      "level": 2
+    },
+    {
+      "title": "Medium Skills ",
+      "page": 230,
+      "level": 2
+    },
+    {
+      "title": "Long Skills ",
+      "page": 231,
+      "level": 2
+    },
+    {
+      "title": "Uma Racing Strategies ",
+      "page": 232,
+      "level": 1
+    },
+    {
+      "title": "Phase Multipliers ",
+      "page": 233,
+      "level": 2
+    },
+    {
+      "title": "Races ",
+      "page": 234,
+      "level": 1
+    },
+    {
+      "title": "How do they work? ",
+      "page": 234,
+      "level": 2
+    },
+    {
+      "title": "Gate Blocks ",
+      "page": 237,
+      "level": 2
+    },
+    {
+      "title": "Secret Stat Checks ",
+      "page": 237,
+      "level": 2
+    },
+    {
+      "title": "Technical Information ",
+      "page": 237,
+      "level": 2
+    }
+  ],
+  "urls": [
+    {
+      "page": 42,
+      "url": "https://gametora.com/umamusume/merchandise"
+    },
+    {
+      "page": 46,
+      "url": "https://gametora.com/umamusume/g1-race-factor-list"
+    },
+    {
+      "page": 47,
+      "url": "https://gametora.com/umamusume/compatibility"
+    },
+    {
+      "page": 47,
+      "url": "https://gametora.com/umamusume/compatibility"
+    },
+    {
+      "page": 50,
+      "url": "https://docs.google.com/document/d/1Q3IJKbtkplmuY-PAJMNjYiLtasv0eU0aIBEqp8_C3tg/edit?tab=t.0"
+    },
+    {
+      "page": 52,
+      "url": "https://uma.pure-db.com/#/search"
+    },
+    {
+      "page": 52,
+      "url": "https://gamewith.jp/uma-musume/article/show/260740"
+    },
+    {
+      "page": 53,
+      "url": "https://djeeta-search.com/index.html"
+    },
+    {
+      "page": 57,
+      "url": "https://gametora.com/umamusume/missions"
+    },
+    {
+      "page": 57,
+      "url": "https://gametora.com/umamusume/races"
+    },
+    {
+      "page": 57,
+      "url": "https://gametora.com/umamusume/missions/history-2022"
+    },
+    {
+      "page": 59,
+      "url": "https://gametora.com/umamusume/supports/10060-riko-kashimoto"
+    },
+    {
+      "page": 59,
+      "url": "https://gametora.com/umamusume/supports/10013-symboli-rudolf"
+    },
+    {
+      "page": 59,
+      "url": "https://gametora.com/umamusume/supports/10025-air-groove"
+    },
+    {
+      "page": 59,
+      "url": "https://gametora.com/umamusume/supports/10025-air-groove"
+    },
+    {
+      "page": 64,
+      "url": "https://euophrys.github.io/uma-tiers/"
+    },
+    {
+      "page": 68,
+      "url": "https://pbs.twimg.com/media/Fu4DJgeaYAIVuWH?format=jpg&name=large"
+    },
+    {
+      "page": 68,
+      "url": "https://media.discordapp.net/attachments/814322761253912587/1101883073211142278/image.png?width=450&height=426"
+    },
+    {
+      "page": 68,
+      "url": "https://gametora.com/umamusume/supports/20012-agnes-tachyon"
+    },
+    {
+      "page": 68,
+      "url": "https://gametora.com/umamusume/supports/20012-agnes-tachyon"
+    },
+    {
+      "page": 68,
+      "url": "https://gametora.com/umamusume/supports/30017-smart-falcon"
+    },
+    {
+      "page": 68,
+      "url": "https://gametora.com/umamusume/supports/30121-mihono-bourbon"
+    },
+    {
+      "page": 68,
+      "url": "https://gametora.com/umamusume/supports/30076-silence-suzuka"
+    },
+    {
+      "page": 68,
+      "url": "https://gametora.com/umamusume/supports/30028-kitasan-black"
+    },
+    {
+      "page": 71,
+      "url": "https://gametora.com/umamusume/supports"
+    },
+    {
+      "page": 71,
+      "url": "https://www.youtube.com/watch?v=GUpJqL3qItU"
+    },
+    {
+      "page": 71,
+      "url": "https://www.youtube.com/watch?v=iavtVTpUmxk"
+    },
+    {
+      "page": 72,
+      "url": "https://gametora.com/umamusume/skills"
+    },
+    {
+      "page": 90,
+      "url": "https://www.youtube.com/watch?v=bpKh-VxG_ak"
+    },
+    {
+      "page": 91,
+      "url": "https://twitter.com/hosinoujisama/status/1499311510450888707?s=19"
+    },
+    {
+      "page": 91,
+      "url": "https://gametora.com/umamusume/nicknames"
+    },
+    {
+      "page": 91,
+      "url": "https://gametora.com/umamusume/races"
+    },
+    {
+      "page": 93,
+      "url": "https://www.youtube.com/watch?v=iavtVTpUmxk"
+    },
+    {
+      "page": 93,
+      "url": "https://www.youtube.com/watch?v=iavtVTpUmxk"
+    },
+    {
+      "page": 96,
+      "url": "https://tiermaker.com/create/uma-musume-mant-scenario-items-tier-list-585481"
+    },
+    {
+      "page": 102,
+      "url": "https://docs.google.com/spreadsheets/d/1pZjX9AGYeWYrGSlgEUSdb7ADwWA52iMUxAw-Ihbp1xE/edit#gid=0"
+    },
+    {
+      "page": 102,
+      "url": "https://www.youtube.com/watch?v=rXzFF2zlUDU"
+    },
+    {
+      "page": 103,
+      "url": "https://gametora.com/umamusume/grand-masters"
+    },
+    {
+      "page": 104,
+      "url": "https://twitter.com/zekkyosensei/status/1629038850021654529"
+    },
+    {
+      "page": 104,
+      "url": "https://docs.google.com/document/d/1fWc31yOOD-3SMJQQ-Mjsj1S9M9iaZoQVvy5OGJw6en4/edit"
+    },
+    {
+      "page": 105,
+      "url": "https://docs.google.com/document/d/19mJAzyljQrfTQz468yIY_1jIfhYdMTGCtFTLe-AKTvc/edit#heading=h.4v0ol5y3lbsm"
+    },
+    {
+      "page": 105,
+      "url": "https://docs.google.com/document/d/1s4fKD7aLnZ0Y7toxAjmsuIjfYr0RAhmKF0ndYsCXebM"
+    },
+    {
+      "page": 105,
+      "url": "https://docs.google.com/document/d/1hBjeQ6J9SQVIOm5sfysy_G2L4ZNRC_ng_-aPZxFLlXg/edit"
+    },
+    {
+      "page": 105,
+      "url": "https://docs.google.com/document/d/1pOYzeqdeFJsDJT_HmXtfB7_S-I6D7AY_GYidXUNZsTI/edit?tab=t.0#heading=h.z64zq6esp2wx"
+    },
+    {
+      "page": 105,
+      "url": "https://docs.google.com/document/d/1v9w4Tr48Xh5mXWHSLGGUU_XEYY148t7wqPd9120QjBU/edit?tab=t.0#heading=h.z64zq6esp2wx"
+    },
+    {
+      "page": 105,
+      "url": "https://docs.google.com/document/d/1kmCbUtdQap3YtXnnGRrdk-_Di3pXaATnJBrPACPQcAc/edit?tab=t.0#heading=h.z64zq6esp2wx"
+    },
+    {
+      "page": 107,
+      "url": "https://gametora.com/umamusume/supports/30072-mayano-top-gun"
+    },
+    {
+      "page": 107,
+      "url": "https://gametora.com/umamusume/supports/30068-curren-chan"
+    },
+    {
+      "page": 107,
+      "url": "https://gametora.com/umamusume/supports/30068-curren-chan"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=3KlScA9VsKM"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=gWczkf2ed-Y"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=V9xWHQRqR10"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=7bjyGVpigOI"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=HcuTrcAoBoE"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=tovU9WY7rpc"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=IoqPmj1Inw8"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=pGoStmOkGls"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=tJBuy6IgGrg"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=rXzFF2zlUDU"
+    },
+    {
+      "page": 109,
+      "url": "https://www.youtube.com/watch?v=AyGHRXQgVp8"
+    },
+    {
+      "page": 110,
+      "url": "https://www.wolframalpha.com/input/?i=y+%3D+%7C100+*+tan%280.017%29%7C+*+200+%2F+x%2C+x+from+350+to+1200"
+    },
+    {
+      "page": 111,
+      "url": "https://www.wolframalpha.com/input/?i=y+%3D+100+-+9000%2Fx%2C+x+from+200+to+1200"
+    },
+    {
+      "page": 111,
+      "url": "https://www.wolframalpha.com/input/?i=y+%3D+%286.5+%2F+log10%280.1*x%2B1%29%29%5E2%2C+x+from+200+to+800"
+    },
+    {
+      "page": 111,
+      "url": "https://www.wolframalpha.com/input/?i=y+%3D+%286.5+%2F+log10%280.1*x%2B1%29%29%5E2%2C+x+from+200+to+800"
+    },
+    {
+      "page": 111,
+      "url": "https://www.wolframalpha.com/input/?i=y+%3D+0.3+%2B+%7C100+*+tan%28theta%29%7C+%2F+10%2C+theta+from+0+to+0.017453"
+    },
+    {
+      "page": 111,
+      "url": "https://www.wolframalpha.com/input/?i=y+%3D+x+%2F+5500+*+log10%28x+*+0.1%29%2C+x+from+200+to+1200"
+    },
+    {
+      "page": 113,
+      "url": "https://twitter.com/ottoh1112/status/1389344141172035585"
+    },
+    {
+      "page": 113,
+      "url": "https://www.wolframalpha.com/input/?i=y+%3D+1+%2B+%28200+%2F+sqrt%28600+*+x%29%29%2C+x+from+200+to+800"
+    },
+    {
+      "page": 114,
+      "url": "https://stacalc.hf-uma.net"
+    },
+    {
+      "page": 120,
+      "url": "https://umsatei.com/"
+    },
+    {
+      "page": 120,
+      "url": "https://yonkim.azurewebsites.net/"
+    },
+    {
+      "page": 123,
+      "url": "https://gametora.com/umamusume/characters"
+    },
+    {
+      "page": 143,
+      "url": "https://cdn.discordapp.com/attachments/814322761253912587/1085216991574495312/FWgMe1BagAUFo62.png"
+    },
+    {
+      "page": 161,
+      "url": "https://docs.google.com/document/d/1Q3IJKbtkplmuY-PAJMNjYiLtasv0eU0aIBEqp8_C3tg/edit"
+    },
+    {
+      "page": 164,
+      "url": "https://gametora.com/umamusume/team-stadium-pvp-scoring"
+    },
+    {
+      "page": 168,
+      "url": "https://vtuberstart.com/umamusume-kyogijo"
+    },
+    {
+      "page": 171,
+      "url": "http://race.wf-calc.net/#/champions-meeting"
+    },
+    {
+      "page": 175,
+      "url": "https://note.com/t_snow/n/n1ebe8a1446e1#a5ad8049-adab-41d1-80b9-9b1ff7d2f490"
+    },
+    {
+      "page": 177,
+      "url": "https://alpha123.github.io/uma-tools/skill-visualizer/#cid=10701"
+    },
+    {
+      "page": 187,
+      "url": "https://i.imgur.com/sQyRFk5.mp4"
+    },
+    {
+      "page": 188,
+      "url": "https://gametora.com/umamusume/events/league-of-heroes"
+    },
+    {
+      "page": 192,
+      "url": "https://docs.google.com/spreadsheets/d/12a50a7qNib2v8j1XTPrAb26iDQ5LrK9tBd0Stzz99Yk/edit#gid=0"
+    },
+    {
+      "page": 206,
+      "url": "https://gametora.com/umamusume/events/trainer-exam"
+    },
+    {
+      "page": 208,
+      "url": "https://gametora.com/umamusume/events/scouting-event"
+    },
+    {
+      "page": 214,
+      "url": "https://gametora.com/umamusume/supports/30028-kitasan-black"
+    },
+    {
+      "page": 216,
+      "url": "https://www.youtube.com/watch?v=ZTw0CI-Lgjk"
+    },
+    {
+      "page": 218,
+      "url": "https://gametora.com/umamusume/skills"
+    },
+    {
+      "page": 221,
+      "url": "https://docs.google.com/spreadsheets/d/12a50a7qNib2v8j1XTPrAb26iDQ5LrK9tBd0Stzz99Yk/edit#gid=0"
+    },
+    {
+      "page": 225,
+      "url": "https://docs.google.com/spreadsheets/u/2/d/12a50a7qNib2v8j1XTPrAb26iDQ5LrK9tBd0Stzz99Yk/edit"
+    },
+    {
+      "page": 226,
+      "url": "https://docs.google.com/spreadsheets/u/2/d/12a50a7qNib2v8j1XTPrAb26iDQ5LrK9tBd0Stzz99Yk/edit"
+    },
+    {
+      "page": 234,
+      "url": "http://race.wf-calc.net/#/champions-meeting"
+    },
+    {
+      "page": 237,
+      "url": "https://twitter.com/umamusu_reveng/status/1377628403403272192"
+    },
+    {
+      "page": 237,
+      "url": "https://docs.google.com/document/d/15VzW9W2tXBBTibBRbZ8IVpW6HaMX8H0RP03kq6Az7Xg/edit"
+    },
+    {
+      "page": 237,
+      "url": "https://docs.google.com/document/d/15VzW9W2tXBBTibBRbZ8IVpW6HaMX8H0RP03kq6Az7Xg/edit"
+    }
+  ]
+}
