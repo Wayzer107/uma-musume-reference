@@ -4,12 +4,12 @@ from pathlib import Path
 import yaml
 
 
-def write_fixture(tmp_path: Path, entries: list[dict], document: str = "# Destination\n\n<!-- source: pages 42; headings: O\u2019Brian -->\n\n<a id=\"obrien\"></a>\n\nhttps://example.com/source\n") -> tuple[Path, Path, Path]:
+def write_fixture(tmp_path: Path, entries: list[dict], document: str = "# Destination\n\n<!-- source: pages 42; headings: O\u2019Brian -->\n\n<a id=\"obrien\"></a>\n\nhttps://example.com/source\n", headings: list[dict] | None = None) -> tuple[Path, Path, Path]:
     inventory = tmp_path / "inventory.json"
     source_map = tmp_path / "map.yml"
     docs = tmp_path / "docs"
     docs.mkdir()
-    inventory.write_text(json.dumps({"start_page": 42, "end_page": 237, "headings": [{"title": "O\u2019Brian", "page": 42, "level": 1}], "urls": [{"page": 42, "url": "https://example.com/source"}]}), encoding="utf-8")
+    inventory.write_text(json.dumps({"start_page": 42, "end_page": 237, "headings": headings or [{"title": "O\u2019Brian", "page": 42, "level": 1}], "urls": [{"page": 42, "url": "https://example.com/source"}]}), encoding="utf-8")
     source_map.write_text(yaml.safe_dump(entries, allow_unicode=True, sort_keys=False), encoding="utf-8")
     (docs / "destination.md").write_text(document, encoding="utf-8")
     return inventory, source_map, docs
@@ -35,6 +35,7 @@ def test_audit_reports_unmapped_duplicate_and_invalid_mapping_fields(tmp_path: P
     entries = [
         complete_entry(destination="missing.md", anchor="", migrated=False, reviewed=False),
         complete_entry(source_page=41),
+        complete_entry(),
         {"source_heading": "Unknown", "source_page": 42, "destination": "destination.md", "anchor": "obrien", "migration_kind": "internal", "migrated": True, "reviewed": True},
     ]
     inventory, source_map, docs = write_fixture(tmp_path, entries, "# Destination\n")
@@ -61,3 +62,16 @@ def test_progress_mode_allows_only_incomplete_flags(tmp_path: Path) -> None:
 
     assert any("incomplete mapping" in item for item in audit(inventory, source_map, docs))
     assert audit(inventory, source_map, docs, allow_incomplete=True) == []
+
+
+def test_audit_requires_a_distinct_correct_page_mapping_for_repeated_titles(tmp_path: Path) -> None:
+    from scripts.audit_migration import audit
+
+    repeated = [{"title": "Repeated", "page": 42, "level": 1}, {"title": "Repeated", "page": 43, "level": 1}]
+    entries = [complete_entry(source_heading="Repeated", source_page=42), complete_entry(source_heading="Repeated", source_page=42)]
+    inventory, source_map, docs = write_fixture(tmp_path, entries, headings=repeated)
+
+    diagnostics = audit(inventory, source_map, docs, allow_incomplete=True)
+
+    assert "duplicate mapping: Repeated (page 42)" in diagnostics
+    assert "unmapped heading: Repeated (page 43)" in diagnostics

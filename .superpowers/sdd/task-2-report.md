@@ -36,3 +36,12 @@
 - Confirmed the audit identifier normalizer intentionally changes only left/right typographic apostrophes.
 - Confirmed source inventory uses inclusive, one-based PDF pages and preserves URI strings verbatim.
 - Pytest exits successfully but emits a non-test failure warning because the workspace's `.pytest_cache` and pytest temporary cleanup locations are access-denied in this environment. This does not affect the 9 passing tests; it should be resolved by restoring write access to those cache directories if pristine pytest output is required.
+
+## Review-fix report
+
+- Replaced title-only audit grouping with a stable source identity: normalized heading title, exact source page, and optional one-based `source_occurrence` for duplicate title/page pairs.
+- A mapping whose title exists but whose page or occurrence does not match inventory now emits an `incorrect source identity` diagnostic; it cannot satisfy another occurrence merely by being in scope.
+- Added regression coverage proving same-title headings on pages 42 and 43 each require one mapping on their own page, and coverage that extraction rejects page 0 and page 3 for a two-page fixture.
+- TDD evidence: the same-title regression failed before the identity fix with title-only `duplicate mapping: Repeated` / `unmapped heading: Repeated` diagnostics; it passes after the fix. The extractor range-validation test passed immediately because validation was already implemented.
+- Verification: `python -m pytest tests/test_audit_migration.py tests/test_extract_assets.py -q` exited 0 with `7 passed in 0.30s`; pytest emitted the pre-existing cache/temp permission warning noted above. `git diff --check` produced no whitespace errors.
+- Review-fix changed files: `scripts/audit_migration.py`, `tests/test_audit_migration.py`, `tests/test_extract_assets.py`, and this report.

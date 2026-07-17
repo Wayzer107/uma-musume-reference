@@ -29,30 +29,57 @@ def _has_anchor(text: str, anchor: str) -> bool:
     return bool(re.search(rf"(?:id=[\"']{escaped}[\"']|\({escaped}\)=|^#{{1,6}}\s+.*\{{#{escaped}\}})", text, re.MULTILINE))
 
 
+def _heading_identities(headings: list[dict]) -> tuple[dict[tuple[str, int, int], dict], dict[str, int], dict[tuple[str, int], int]]:
+    identities: dict[tuple[str, int, int], dict] = {}
+    title_counts: dict[str, int] = {}
+    occurrences: dict[tuple[str, int], int] = {}
+    for heading in headings:
+        title = _identifier(heading["title"])
+        page = heading["page"]
+        base = (title, page)
+        occurrence = occurrences.get(base, 0) + 1
+        occurrences[base] = occurrence
+        identities[(title, page, occurrence)] = heading
+        title_counts[title] = title_counts.get(title, 0) + 1
+    return identities, title_counts, occurrences
+
+
+def _heading_label(heading: dict, occurrence: int, title_counts: dict[str, int], page_occurrences: dict[tuple[str, int], int]) -> str:
+    title = heading["title"]
+    if title_counts[_identifier(title)] == 1:
+        return title
+    label = f"{title} (page {heading['page']})"
+    return f"{label}, occurrence {occurrence}" if page_occurrences[(_identifier(title), heading["page"])] > 1 else label
+
+
 def audit(inventory_path: Path, map_path: Path, docs_path: Path, allow_incomplete: bool = False) -> list[str]:
     """Return sorted diagnostics for an inventory/map/docs consistency check."""
     inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
     entries = _entries(map_path)
     headings = inventory.get("headings", [])
     start_page, end_page = inventory["start_page"], inventory["end_page"]
-    expected = {_identifier(item["title"]): item for item in headings}
+    expected, title_counts, page_occurrences = _heading_identities(headings)
     diagnostics: list[str] = []
-    grouped: dict[str, list[dict]] = {}
+    grouped: dict[tuple[str, int, int], list[dict]] = {}
     for entry in entries:
         title = str(entry.get("source_heading", ""))
-        key = _identifier(title)
-        grouped.setdefault(key, []).append(entry)
-        if key not in expected:
-            diagnostics.append(f"unknown heading: {title}")
         page = entry.get("source_page")
         if not isinstance(page, int) or page < start_page or page > end_page:
             diagnostics.append(f"pre-scope source page: {title} ({page})")
+        occurrence = entry.get("source_occurrence", 1)
+        key = (_identifier(title), page, occurrence)
+        grouped.setdefault(key, []).append(entry)
+        if _identifier(title) not in title_counts:
+            diagnostics.append(f"unknown heading: {title}")
+        elif key not in expected:
+            diagnostics.append(f"incorrect source identity: {title} (page {page}, occurrence {occurrence})")
     for key, item in expected.items():
         matches = grouped.get(key, [])
         if len(matches) != 1:
+            label = _heading_label(item, key[2], title_counts, page_occurrences)
             if len(matches) > 1:
-                diagnostics.append(f"duplicate mapping: {item['title']}")
-            diagnostics.append(f"unmapped heading: {item['title']}")
+                diagnostics.append(f"duplicate mapping: {label}")
+            diagnostics.append(f"unmapped heading: {label}")
 
     all_docs = "\n".join(path.read_text(encoding="utf-8") for path in sorted(docs_path.rglob("*.md"))) if docs_path.exists() else ""
     for entry in entries:
