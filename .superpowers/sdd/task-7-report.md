@@ -80,3 +80,25 @@ No screenshot was added to the repository. The parent matrix runner should
 perform the final post-fix document-width confirmation because the isolated
 CDP override also included wider theme/off-canvas `documentElement` geometry
 unrelated to the two Training content offenders.
+
+## Final post-fix matrix result
+
+The parent matrix rerun completed after the supplemental overflow fix:
+
+- 28/28 desktop/mobile route checks completed in headless Edge;
+- every route had one H1, navigation, footer, meaningful content, and no
+  framework overlay;
+- zero missing images or image alt text and zero relevant console events;
+- the Home -> Scenario Guides navigation interaction reached the expected
+  route, title, and H1;
+- desktop and mobile screenshots for every representative route were visually
+  inspected, with focused formula, table, and footer captures;
+- mobile formula links wrap; the stamina table scrolls locally without
+  expanding `body`; no clipping, unreadable scaling, broken nesting, or image
+  defect remained.
+
+The only wider `documentElement` measurements came from hidden RTD-theme
+off-canvas geometry. `body.scrollWidth == body.clientWidth == 390`, the
+document roots already hide horizontal overflow, no Mechanics element crossed
+the viewport, and the Training table's wide descendants remain inside its
+local scroll container.

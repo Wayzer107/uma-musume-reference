@@ -139,3 +139,38 @@ GREEN:
   matrix runner remains the authoritative final document-width recheck.
 
 Supplemental commit: the SHA returned by the implementer is authoritative.
+
+## Authoritative post-fix rendered QA
+
+The parent recovery session reran the complete rendered matrix after the
+supplemental fix using installed headless Microsoft Edge:
+
+- viewports: 1440x1000 desktop and 390x844 mobile;
+- routes: home; all six substantive scenarios plus Other Scenarios; uniques;
+  reviews; competitive; mechanics; Training/wide table; and Credits;
+- 28 route/viewport checks total;
+- screenshots captured for every route and viewport, plus focused mobile
+  formula/table and footer states;
+- zero missing images, missing alt text, extra/missing H1s, framework overlays,
+  or relevant console events;
+- navigation and attribution footer present on every route;
+- Home -> Scenario Guides click reached `scenarios/index.html`, with the
+  expected page title and H1.
+
+Visual inspection found no clipping, unreadable scaling, broken nesting, or
+image defects. Formula links wrap within the mobile content column. The
+Required Stamina table retains its 522px intrinsic content behind a local
+horizontal scrollbar inside a 336px table viewport; surrounding prose remains
+inside the mobile content column.
+
+Chromium's `documentElement.scrollWidth` continues to include hidden
+Read-the-Docs off-canvas/theme geometry on mobile Mechanics and Training.
+This is not user-visible page overflow: `html` and `body` use hidden
+horizontal overflow, `body.scrollWidth == body.clientWidth == 390` in the
+authoritative matrix, no Mechanics element exceeded the viewport, and the
+Training table's only wide descendants are contained by its own
+`overflow-x: auto` viewport.
+
+The in-app Browser remained unavailable (`[]`), so the permitted installed
+headless Edge fallback was used. QA screenshots and controller scripts remain
+uncommitted under `_build/`.
